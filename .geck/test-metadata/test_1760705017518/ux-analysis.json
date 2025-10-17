@@ -1,0 +1,152 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Homepage load",
+        "stepStatus": "pass",
+        "details": [
+          "All nine tests begin by navigating to http://localhost:8501.",
+          "Page consistently loads, but nearly every UI review flags alignment, spacing, typography and spelling (‘persons’) issues."
+        ]
+      },
+      {
+        "title": "Basic form inputs – Name field",
+        "stepStatus": "fail",
+        "details": [
+          "Test ‘User Input Validation – Name Field’ cannot find the name input (step 2 hard failure).",
+          "Automated runner retries 15 times, then aborts remaining steps (all subsequent name-field scenarios remain pending)."
+        ]
+      },
+      {
+        "title": "Basic form inputs – Age field",
+        "stepStatus": "fail",
+        "details": [
+          "Age field is visible (step 2 pass) but entering non-numeric text fails (HTML number input won’t accept ‘abc’).",
+          "Down-stream tests (range checks, submit flow) never run."
+        ]
+      },
+      {
+        "title": "Unit conversion tool",
+        "stepStatus": "fail",
+        "details": [
+          "Metric → Imperial flow passes through 8 steps, confirming radio toggles and auto-filled conversions.",
+          "Imperial → Metric back-conversion (step 9) times out – expected ‘70 kg’ result never appears. Screenshot not captured."
+        ]
+      },
+      {
+        "title": "Meal plan generation via ‘Create a Basket’",
+        "stepStatus": "fail",
+        "details": [
+          "Button is found and clicked; high-level headings appear, but step 6 cannot verify breakfast/lunch/dinner rows (locator timeout).",
+          "Remaining checks for calories and algorithm are skipped."
+        ]
+      },
+      {
+        "title": "Meal plan display – calorie distribution",
+        "stepStatus": "fail",
+        "details": [
+          "Page loads, but 50 % breakfast calorie text not found (step 3). Subsequent lunch/dinner checks stay pending."
+        ]
+      },
+      {
+        "title": "AI meal-plan generation via ‘Generate Meal Plan’",
+        "stepStatus": "fail",
+        "details": [
+          "Test cannot locate the ‘Generate Meal Plan’ button at all (step 2). Entire AI/Groq flow aborted."
+        ]
+      },
+      {
+        "title": "AI meal descriptions quality check",
+        "stepStatus": "fail",
+        "details": [
+          "Page opens, but strict locator fails while searching for creative meal names (15 matches; none uniquely identified)."
+        ]
+      },
+      {
+        "title": "Gender selection radio buttons",
+        "stepStatus": "pass",
+        "details": [
+          "Only fully passing test. Both ‘Male’ and ‘Female’ can be selected and BMR text updates, though values shown are odd (5 cal & ‑161 cal).",
+          "UI reviews still flag spacing/typo issues."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "• Hopeful start: Site loads quickly and looks functional, but first-impression marred by visible typos and cluttered layout. \n• Rising frustration: Name field missing, age validation unusable, key buttons invisible or unresponsive. Confidence drops sharply. \n• Momentary relief: Unit toggles and gender radios work, showing the app can do something right. \n• Let-down: Critical calculations (unit back-conversion, calorie distribution) fail, causing distrust in accuracy. \n• Final sentiment: User feels the app is unreliable and visually unpolished; unlikely to continue or recommend.",
+  "qualitative_opportunities": [
+    {
+      "area": "Missing or undiscoverable controls (Name input, Generate Meal Plan button)",
+      "why_it_matters": "Core tasks are blocked; users abandon within seconds if they can’t find or use main inputs.",
+      "next_actions": [
+        "Audit component rendering logic—ensure all mandatory fields/buttons mount before page paints.",
+        "Add smoke tests for element presence on initial load.",
+        "Provide fallback/error message when a component fails to render."
+      ]
+    },
+    {
+      "area": "Validation & calculation logic (age input, unit back-conversion, calorie/BMR outputs)",
+      "why_it_matters": "Incorrect or absent calculations destroy trust and utility.",
+      "next_actions": [
+        "Allow graceful handling of invalid input; show inline error instead of silent failure.",
+        "Verify conversion equations with unit tests; add debounce to avoid race conditions.",
+        "Clamp or sanity-check BMR outputs; negative calories indicate formula error."
+      ]
+    },
+    {
+      "area": "Visual alignment, spacing, and typography",
+      "why_it_matters": "Crowded, uneven UI feels amateur and undermines credibility.",
+      "next_actions": [
+        "Implement a design system / CSS utility scale for consistent margins & padding.",
+        "Use flex/grid to align labels with inputs; test at common breakpoints.",
+        "Standardize heading/body font sizes and weights."
+      ]
+    },
+    {
+      "area": "Button styling & discoverability",
+      "why_it_matters": "Primary actions must stand out; users scan for buttons to proceed.",
+      "next_actions": [
+        "Adopt consistent color, size and shape for all primary buttons (‘Create a Basket’, ‘Generate Meal Plan’, ‘Submit’).",
+        "Add hover/focus states to meet accessibility contrast ratios.",
+        "Position key buttons above the fold."
+      ]
+    },
+    {
+      "area": "Copy & micro-content quality",
+      "why_it_matters": "Typos reduce trust and can confuse non-native speakers.",
+      "next_actions": [
+        "Run spell-check (‘person’s’, ‘meal planner’), plain-language review.",
+        "Create content checklist in CI to block deploys with known typos."
+      ]
+    },
+    {
+      "area": "Accessibility (labels, aria, contrast)",
+      "why_it_matters": "Mis-aligned labels and missing aria attributes hurt keyboard and screen-reader users.",
+      "next_actions": [
+        "Ensure every input has a visible label and matching aria-label.",
+        "Use Lighthouse/axe automated audits; fix color contrast failures."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Render-blocking bug hunt: Guarantee Name input & key buttons always appear; add automated smoke test."
+    },
+    {
+      "rank": 2,
+      "description": "Fix calculation logic & validation (age numeric check, unit back-conversion, BMR negative values)."
+    },
+    {
+      "rank": 3,
+      "description": "Global typography and spacing clean-up via CSS variables or design-token system—quick visual lift."
+    },
+    {
+      "rank": 4,
+      "description": "Correct all spelling/grammar in static copy; easiest credibility win."
+    },
+    {
+      "rank": 5,
+      "description": "Standardize primary button style and placement to guide user flow."
+    }
+  ]
+}

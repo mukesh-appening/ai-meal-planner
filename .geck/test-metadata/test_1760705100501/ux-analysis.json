@@ -1,0 +1,173 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "1. Visitor lands on the AI-Meal-Planner homepage",
+        "stepStatus": "pass",
+        "details": [
+          "Site loads in browser at http://localhost:8501."
+        ]
+      },
+      {
+        "title": "2. Looks for basic name input field",
+        "stepStatus": "fail",
+        "details": [
+          "Automation cannot find the field (infinite retries).",
+          "Hard stop – subsequent name-field tests never run."
+        ]
+      },
+      {
+        "title": "3. Fills age field and tries validation cases",
+        "stepStatus": "mixed",
+        "details": [
+          "Field visible but rejects non-numeric input with cryptic browser error, not custom message.",
+          "Lower-bound, upper-bound, empty-state tests stay pending."
+        ]
+      },
+      {
+        "title": "4. Uses unit-conversion tool (Metric ⇄ Imperial)",
+        "stepStatus": "mixed",
+        "details": [
+          "Metric → Imperial path works.",
+          "Imperial → Metric fails – expected converted value (\"70 kg\") never appears."
+        ]
+      },
+      {
+        "title": "5. Clicks “Create a Basket” to generate meal plan",
+        "stepStatus": "mixed",
+        "details": [
+          "Button exists and returns a plan table.",
+          "Missing or extreme calorie numbers and missing breakfast/lunch/dinner rows trigger test failure."
+        ]
+      },
+      {
+        "title": "6. Examines calorie-distribution view",
+        "stepStatus": "fail",
+        "details": [
+          "UI never shows 50 % / 33 % / 17 % labels; test times out."
+        ]
+      },
+      {
+        "title": "7. Looks for “Generate Meal Plan” (Llama-3) flow",
+        "stepStatus": "fail",
+        "details": [
+          "Button not found; can’t trigger generative AI descriptions."
+        ]
+      },
+      {
+        "title": "8. Interacts with gender radio buttons",
+        "stepStatus": "pass",
+        "details": [
+          "Selecting Male/Female updates BMR value (though numbers look off)."
+        ]
+      },
+      {
+        "title": "9. Reviews overall layout, dark theme & responsiveness",
+        "stepStatus": "fail",
+        "details": [
+          "Numerous alignment, spacing, typography, and spelling issues flagged.",
+          "‘Ensure all elements visible’ step loops then fails."
+        ]
+      },
+      {
+        "title": "10. Tests invalid inputs (negative age, large numbers, blanks)",
+        "stepStatus": "fail",
+        "details": [
+          "No user-friendly error message appears for “-1” age.",
+          "Further edge-case checks remain pending."
+        ]
+      },
+      {
+        "title": "11. Attempts to simulate API/network failures",
+        "stepStatus": "fail",
+        "details": [
+          "No visible way to trigger error; can’t verify fallback messaging."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Curiosity and mild optimism on page load quickly turn into confusion when basic fields are missing. Frustration mounts as conversions and validations fail. A brief moment of confidence appears when gender selection behaves correctly, but overall sentiment ends in disappointment due to layout issues, missing buttons, and absent error feedback.",
+  "qualitative_opportunities": [
+    {
+      "area": "Form field visibility, alignment, and labeling",
+      "why_it_matters": "Users abandon when they can’t immediately see or trust where to type. Misaligned labels feel unpolished and slow entry.",
+      "next_actions": [
+        "Give every input a clear visible label and placeholder.",
+        "Apply a grid or flex layout so labels and fields align vertically.",
+        "Add aria-labels that match visible text to help automation and screen readers."
+      ]
+    },
+    {
+      "area": "Buttons & primary actions discoverability",
+      "why_it_matters": "Missing or hard-to-see CTA (“Generate Meal Plan”, “Submit”) blocks task completion and causes test & user failure.",
+      "next_actions": [
+        "Audit each flow for a single, visually dominant primary button.",
+        "Ensure contrast ratio >4.5:1 and consistent style (size, color).",
+        "Keep naming consistent with test scripts and user copy (e.g., ‘Generate Meal Plan’ everywhere)."
+      ]
+    },
+    {
+      "area": "Input validation & error messaging",
+      "why_it_matters": "Silent failures (e.g., non-numeric age, negative numbers) leave users guessing and erode trust.",
+      "next_actions": [
+        "Client-side validator should intercept bad values and show inline messages (“Please enter a positive number”).",
+        "Reserve space beneath inputs for errors to avoid layout shift.",
+        "Unit-test common edge cases (empty, large, special chars)."
+      ]
+    },
+    {
+      "area": "Copy quality (spelling, grammar, clarity)",
+      "why_it_matters": "Typos (“persons”) and inconsistent wording lower credibility and break automated selectors.",
+      "next_actions": [
+        "Run content through spell-check and style guide pass.",
+        "Create a copy-lint step in CI.",
+        "Update test locators after copy is frozen to avoid brittle selectors."
+      ]
+    },
+    {
+      "area": "Calculation & conversion accuracy",
+      "why_it_matters": "Wrong BMR or unit conversions undermine the product’s core promise and trigger support burden.",
+      "next_actions": [
+        "Add unit tests for every conversion path.",
+        "Display calculation formula or ‘Updated!’ toast so users know it ran.",
+        "Debounce input to avoid premature calculations with empty fields."
+      ]
+    },
+    {
+      "area": "Layout consistency (spacing, typography, dark theme)",
+      "why_it_matters": "Uneven spacing and mismatched fonts cause cognitive load and make the app feel unfinished.",
+      "next_actions": [
+        "Adopt a design system / spacing scale (e.g., 8-pt).",
+        "Use CSS variables for theme colors and typography.",
+        "Add visual regression tests for key pages."
+      ]
+    },
+    {
+      "area": "Resilience to API or network errors",
+      "why_it_matters": "External AI and API calls can fail; lack of graceful fallback creates dead-ends.",
+      "next_actions": [
+        "Surface a user-friendly toast (“Service temporarily unavailable—try again later”).",
+        "Implement retry with back-off and offline caching where possible.",
+        "Provide stub/mock endpoints for QA to simulate failures."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Fix missing/hidden primary buttons and inputs so core flows are discoverable."
+    },
+    {
+      "rank": 2,
+      "description": "Add inline validation with clear error messages for age, name, and other numeric fields."
+    },
+    {
+      "rank": 3,
+      "description": "Resolve obvious typos and copy inconsistencies – quick text edit with high trust impact."
+    },
+    {
+      "rank": 4,
+      "description": "Standardize basic layout spacing and label alignment using a simple grid or CSS utility classes."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Launch & Landing",
+        "stepStatus": "pass",
+        "details": [
+          "Every test begins by opening http://localhost:8501 – the page reliably loads."
+        ]
+      },
+      {
+        "title": "First-impression UI scan",
+        "stepStatus": "mixed",
+        "details": [
+          "Automated UI review flags 2-5 visual problems on every screenshot: mis-alignment, inconsistent typography, weak contrast, and a recurring typo (\"persons\").",
+          "No visual hierarchy or clear primary CTA surfaced."
+        ]
+      },
+      {
+        "title": "Locate core input fields (Name / Age / Weight / Height)",
+        "stepStatus": "fail",
+        "details": [
+          "Several tests cannot find the Name field at all – automation gives up after 15 retries.",
+          "Weight/height fields intermittently fail to accept values – Playwright cannot ‘fill’ number inputs; suggests they are disabled or masked."
+        ]
+      },
+      {
+        "title": "Interact with primary actions (Create a Basket, Generate Meal Plan, Submit/Calculate)",
+        "stepStatus": "fail",
+        "details": [
+          "Buttons are missing or hard to spot in multiple tests – automation can’t click ‘Generate Meal Plan’.",
+          "‘Create a Basket’ is sometimes found but lacks visual prominence; still fails downstream validations."
+        ]
+      },
+      {
+        "title": "Validation & Error handling",
+        "stepStatus": "fail",
+        "details": [
+          "Negative / non-numeric / extreme values are accepted without blocking or error messages (tests time out waiting for expected errors).",
+          "BMR calculations show impossible numbers (5 calories, –161 calories)."
+        ]
+      },
+      {
+        "title": "Feature-specific flows",
+        "stepStatus": "mixed",
+        "details": [
+          "Unit conversion: metric→imperial works one way but fails returning to metric (results not rendered).",
+          "Gender toggle works (all steps passed) but still shows UI inconsistencies.",
+          "API / network failure scenarios cannot be simulated – no hooks in UI to surface such errors."
+        ]
+      },
+      {
+        "title": "Edge cases & extreme profiles",
+        "stepStatus": "fail",
+        "details": [
+          "Form submission with extreme values often hangs; tests can’t capture a final state."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Starts with mild confidence (page loads) → immediate confusion (can’t find inputs / buttons) → frustration (no validation feedback, typos, misalignment) → distrust (nonsensical calorie/BMR results) → abandonment (tests time out or fail).",
+  "qualitative_opportunities": [
+    {
+      "area": "Form field visibility & behaviour",
+      "why_it_matters": "If users can’t see or interact with inputs, they cannot progress – core functional blocker.",
+      "next_actions": [
+        "Explicitly label inputs with visible text & aria-labels.",
+        "Ensure number inputs allow keyboard entry; remove hidden overlay layers.",
+        "Add focus styles so users see active fields."
+      ]
+    },
+    {
+      "area": "Primary CTAs (Create Basket / Generate Meal Plan / Submit)",
+      "why_it_matters": "Users must recognise the next step instantly; hidden or inconsistent buttons stall conversion.",
+      "next_actions": [
+        "Place CTAs in a consistent location with high-contrast color.",
+        "Use descriptive labels (‘Generate Meal Plan’) and keep only one primary action per screen.",
+        "Audit responsive breakpoints so CTAs never fall below the fold."
+      ]
+    },
+    {
+      "area": "Validation & Error Messaging",
+      "why_it_matters": "Silent failures erode trust and create frustration; clear messages keep users informed and in control.",
+      "next_actions": [
+        "Add front-end validation for empty, non-numeric, negative, or extreme values.",
+        "Display inline error text next to each offending field.",
+        "Prevent form submission until errors are resolved."
+      ]
+    },
+    {
+      "area": "Calculation Logic & Output Accuracy",
+      "why_it_matters": "Inaccurate BMR/calorie results undermine credibility of the entire app.",
+      "next_actions": [
+        "Review formula implementation; add unit tests for realistic ranges.",
+        "Display sample expected range in UI so obvious outliers are caught.",
+        "Highlight when values are out of plausible human range."
+      ]
+    },
+    {
+      "area": "Typography, spacing & visual hierarchy",
+      "why_it_matters": "Consistent, readable design helps users focus on content and actions; current clutter causes cognitive load.",
+      "next_actions": [
+        "Define design tokens for font sizes, weights, colors, spacing.",
+        "Align labels and inputs in a clean grid.",
+        "Increase contrast for body text vs background."
+      ]
+    },
+    {
+      "area": "Copy correctness",
+      "why_it_matters": "Typos (‘persons’) immediately reduce perceived quality.",
+      "next_actions": [
+        "Run copy pass; add automated spell-check in CI.",
+        "Have content style guide and peer review process."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Fix obvious typo (‘persons’ → ‘person’s’) across all headings/descriptions."
+    },
+    {
+      "rank": 2,
+      "description": "Surface primary CTA with distinctive styling and predictable placement."
+    },
+    {
+      "rank": 3,
+      "description": "Enable keyboard entry for number inputs and ensure they accept/retain values."
+    },
+    {
+      "rank": 4,
+      "description": "Implement basic front-end validation & inline error messages for all form fields."
+    },
+    {
+      "rank": 5,
+      "description": "Re-calculate BMR formula and sanity-check outputs to avoid implausible calorie numbers."
+    }
+  ]
+}

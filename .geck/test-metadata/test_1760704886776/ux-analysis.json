@@ -1,0 +1,129 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Launch site",
+        "stepStatus": "pass",
+        "details": [
+          "All three tests successfully reached http://localhost:8501.",
+          "UI review flagged multiple cosmetic issues (button style, alignment, typography, color contrast, copy)."
+        ]
+      },
+      {
+        "title": "Locate & test NAME input (Test 1 – User Input Validation - Name Field)",
+        "stepStatus": "fail",
+        "details": [
+          "Automation could not find the input with aria-label “Enter your name”.",
+          "Runner hit retry loop (15×) then aborted → hard functional failure.",
+          "Follow-up input-behaviour steps (enter name, clear, special chars, long string, screenshot) were never executed."
+        ]
+      },
+      {
+        "title": "Locate AGE input (Test 2 – Age Field & BMR)",
+        "stepStatus": "pass",
+        "details": [
+          "Age field visible; UI still shows alignment / padding problems."
+        ]
+      },
+      {
+        "title": "Reject non-numeric AGE value",
+        "stepStatus": "fail",
+        "details": [
+          "Attempt to type letters into <input type=number> failed (browser blocked action).",
+          "Down-stream steps—range validation, full BMR flow—never executed."
+        ]
+      },
+      {
+        "title": "Unit conversion workflow (Test 3 – Metric ⇄ Imperial)",
+        "stepStatus": "mixed",
+        "details": [
+          "Steps 1-8 (load tool, enter metric, auto-convert to imperial, switch to imperial, enter data) all passed though UI issues persisted.",
+          "Step 9 FAILED: expected metric equivalents were not rendered within 5 s (locator ‘70 kg’ not found).",
+          "Final screenshot step skipped."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Shopper begins optimistic when the page loads, but quickly feels confused when the Name field is missing. Confidence briefly returns during the Age and Unit-conversion flows where fields appear and calculations start working, yet repeated layout quirks chip away at trust. Each hard failure (Name input missing, Age validation crash, final Metric value not shown) produces spikes of frustration and doubt about the app’s reliability. Overall emotion: growing skepticism and irritation, ending without task completion.",
+  "qualitative_opportunities": [
+    {
+      "area": "Missing / mis-labelled form elements (Name field, aria-labels)",
+      "why_it_matters": "Core tasks fail completely when required inputs are absent or cannot be located; also hurts accessibility.",
+      "next_actions": [
+        "Add Name input to DOM or correct its aria-label to “Enter your name”.",
+        "Audit every form control for unique, accurate aria-labels."
+      ]
+    },
+    {
+      "area": "Input-type / validation handling (Age field)",
+      "why_it_matters": "Native <input type=number> blocks text entry, causing hard stops in validation testing and confusing users.",
+      "next_actions": [
+        "Allow text entry then validate, or keep numeric type but surface inline error when non-numeric keys are pressed.",
+        "Add min/max attributes and friendly error messages for out-of-range ages."
+      ]
+    },
+    {
+      "area": "Calculation & result rendering timing (Unit conversion step 9)",
+      "why_it_matters": "Users perceive the tool as broken if results don’t appear quickly or at all.",
+      "next_actions": [
+        "Ensure conversion logic fires after imperial entry and mounts result nodes.",
+        "Add loading indicator or debounce so user knows work is happening.",
+        "Write unit tests for conversion accuracy."
+      ]
+    },
+    {
+      "area": "Layout consistency (alignment, padding, spacing)",
+      "why_it_matters": "Visual disorder lowers perceived quality and can impair scan-ability and form comprehension.",
+      "next_actions": [
+        "Apply a grid / flex layout to align labels with inputs.",
+        "Standardise spacing tokens in CSS/utility classes.",
+        "Run visual regression tests."
+      ]
+    },
+    {
+      "area": "Button presence and styling",
+      "why_it_matters": "Missing or inconsistent buttons block task completion and diminish affordance.",
+      "next_actions": [
+        "Verify every form has a clearly styled primary action (e.g., “Submit”, “Calculate”).",
+        "Adopt design-system button component for consistent size, color, hover states."
+      ]
+    },
+    {
+      "area": "Typography & copy accuracy",
+      "why_it_matters": "Typos (“a persons”, “meals planner”) and unclear hierarchy erode trust.",
+      "next_actions": [
+        "Proof-read all copy; run spell-check CI step.",
+        "Define typographic scale (H1/H2/body) and apply semantically."
+      ]
+    },
+    {
+      "area": "Color contrast",
+      "why_it_matters": "Low contrast fails accessibility and readability.",
+      "next_actions": [
+        "Run WCAG contrast checks; adjust palette or font weight as needed."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Add / properly label Name input and verify it renders on first load."
+    },
+    {
+      "rank": 2,
+      "description": "Surface inline validation for Age field instead of blocking non-numeric entry entirely."
+    },
+    {
+      "rank": 3,
+      "description": "Ensure unit-conversion results render immediately after input; add loading hint if computation is async."
+    },
+    {
+      "rank": 4,
+      "description": "Fix glaring layout misalignments by applying consistent grid/padding to form labels & inputs."
+    },
+    {
+      "rank": 5,
+      "description": "Correct visible typos and adopt a standard button component to improve first-impression polish."
+    }
+  ]
+}

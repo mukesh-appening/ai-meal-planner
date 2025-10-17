@@ -1,0 +1,123 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Test 1 – Navigate to homepage",
+        "stepStatus": "pass",
+        "details": [
+          "Browser opened http://localhost:8501.",
+          "Visual review flagged 2 UI issues (button styling missing, copy typo \"persons\")."
+        ]
+      },
+      {
+        "title": "Test 1 – Locate name input",
+        "stepStatus": "fail",
+        "details": [
+          "Automation could not find input labelled “Enter your name.”",
+          "Retry loop hit 15-sub-step limit ⇒ hard failure; remainder of test aborted."
+        ]
+      },
+      {
+        "title": "Test 2 – Navigate to homepage",
+        "stepStatus": "pass",
+        "details": [
+          "Same URL loaded successfully.",
+          "Visual review flagged 4 layout/styling issues (mis-aligned inputs, missing/unclear submit button, inconsistent padding)."
+        ]
+      },
+      {
+        "title": "Test 2 – Verify age input visible",
+        "stepStatus": "pass",
+        "details": [
+          "Age input (type=number) found and visible.",
+          "UI review still notes styling inconsistencies."
+        ]
+      },
+      {
+        "title": "Test 2 – Try entering non-numeric age",
+        "stepStatus": "fail",
+        "details": [
+          "Automation attempted to type “abc” into input[type=number] and was blocked (Playwright error).",
+          "Down-stream validation steps (range checks, BMR calc) never executed."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "The shopper begins confident as pages load quickly, but small visual polish issues already chip away at trust. When the Name field is simply missing (or undiscoverable), confidence drops sharply to frustration—nothing else can be tested. In the second run, hope returns when the Age field is visible, yet inconsistent layout still feels sloppy. Attempting to enter text and instantly failing with no graceful error leaves the user confused and stuck, ending the journey with high frustration and low confidence in the product’s reliability.",
+  "qualitative_opportunities": [
+    {
+      "area": "Missing or hidden Name input",
+      "why_it_matters": "Primary task blocker—users cannot proceed at all, causing immediate abandonment.",
+      "next_actions": [
+        "Confirm component is rendered on initial load; avoid lazy-loading behind scroll.",
+        "Add automated smoke test to assert presence on every deploy.",
+        "If conditional, give clear instructions or progressive disclosure."
+      ]
+    },
+    {
+      "area": "Rigid Age field (input[type=number]) rejects non-numeric characters without guidance",
+      "why_it_matters": "Users often type or paste values; silent rejection feels like breakage.",
+      "next_actions": [
+        "Allow text entry then validate on blur/submit with helpful inline message.",
+        "Show placeholder or helper text “Numbers only”.",
+        "Capture invalid keystrokes but display toast explaining why."
+      ]
+    },
+    {
+      "area": "Form layout & alignment (labels, inputs, padding, button visibility)",
+      "why_it_matters": "Visual inconsistency erodes credibility and slows scanning, especially on forms.",
+      "next_actions": [
+        "Apply a shared spacing/typography system (CSS variables or utility classes).",
+        "Verify responsive grid so labels align across viewports.",
+        "Ensure primary action button is visually prominent and above the fold."
+      ]
+    },
+    {
+      "area": "Button styling & visibility",
+      "why_it_matters": "Unclear CTAs lead to hesitation and incomplete flows.",
+      "next_actions": [
+        "Audit button sizes/colours vs. WCAG and brand guidelines.",
+        "Add hover/focus states and minimum hit areas.",
+        "Run quick user test to confirm button discoverability."
+      ]
+    },
+    {
+      "area": "Copy accuracy (e.g., \"persons\" typo)",
+      "why_it_matters": "Typos reduce professionalism and trust.",
+      "next_actions": [
+        "Add copy review step to PR checklist.",
+        "Run automated spell-check in CI pipeline."
+      ]
+    },
+    {
+      "area": "Graceful error handling / feedback loops",
+      "why_it_matters": "Raw technical errors (e.g., Playwright trace) surface to users or block flows.",
+      "next_actions": [
+        "Catch validation errors and display human-readable messages.",
+        "Set test automation timeouts and fallback states to avoid infinite loops."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Ensure Name input renders on initial page load (no hidden state or incorrect selector)."
+    },
+    {
+      "rank": 2,
+      "description": "Replace rigid number input with flexible text input + validation OR keep number type but add inline helper/error messaging."
+    },
+    {
+      "rank": 3,
+      "description": "Fix visible alignment & padding across form elements using a global spacing guideline."
+    },
+    {
+      "rank": 4,
+      "description": "Make the primary submit/calculate button clearly styled and positioned consistently."
+    },
+    {
+      "rank": 5,
+      "description": "Run a quick copy-editing pass to remove typos like “persons.”"
+    }
+  ]
+}

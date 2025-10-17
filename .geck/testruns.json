@@ -1,0 +1,2438 @@
+[
+  {
+    "id": "test_1760704831168",
+    "status": "failed",
+    "progress": 13,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to http://localhost:8501",
+        "stepStatusReason": "Open a web browser and navigate to http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button styles not visible in the provided screenshot."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo found in 'persons' should be 'person's'."
+            }
+          ]
+        },
+        "runTime": 17867
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "fail",
+        "stepDescription": "Check that the name input field is visible and correctly displayed on the page",
+        "stepStatusReason": "Maximum sub-steps limit (15) exceeded - possible infinite loop or complex step",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the input field with aria-label \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the input field with aria-label \"Enter your name\" is visible on the page. - will retry in 2 * 100ms"
+        ],
+        "runTime": 167291
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pending",
+        "stepDescription": "Enter a valid name, such as 'John Doe', into the name input field to confirm proper input acceptance",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Clear the name input field to test its handling of an empty value",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Input special characters, for example '!@#$%^&*()', into the name field and observe its behavior",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Enter a very long string into the name field to test its handling of extended text inputs",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Review the responses and display of the name input field for each scenario to ensure correct validation and handling",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Take a screenshot of the final state to confirm that the name input field behaves as expected",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760705245762,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704831168/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the name input field validation and behavior. Verify that the name field accepts text input, displays correctly, and handles various input scenarios including empty values, special characters, and long names.",
+    "url": "http://localhost:8501",
+    "testname": "User Input Validation - Name Field",
+    "finishedAt": 1760705431037,
+    "totalTimeElapsed": 185275,
+    "promptTokens": 2961,
+    "completionTokens": 1008,
+    "totalTokens": 3969,
+    "costEstimate": 0.0010489499999999999,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760704856906",
+    "status": "failed",
+    "progress": 22,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open the web browser and navigate to the URL http://localhost:8501",
+        "stepStatusReason": "Open the web browser and navigate to the URL http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Age input and other fields misaligned."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Missing submit button visibility or clarity."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels not aligned properly with inputs."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around input fields."
+            }
+          ]
+        },
+        "runTime": 23590
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Verify that the age input field is visible on the page",
+        "stepStatusReason": "Verify that the age input field with aria-label \"Enter your age\" is visible on the page.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the age input field with aria-label \"Enter your age\" is visible on the page.",
+          "Completed: Verify that the age input field with aria-label \"Enter your age\" is visible on the page."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "The button size is inconsistent with form inputs."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around input fields."
+            }
+          ]
+        },
+        "runTime": 25651
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "fail",
+        "stepDescription": "Enter a non-numeric value into the age field to confirm that it rejects inappropriate input",
+        "stepStatusReason": "locator.fill: Error: Cannot type text into input[type=number]\nCall log:\n  - waiting for locator('input#number_input_2')\n    - locator resolved to <input name=\"\" step=\"1\" value=\"0\" type=\"number\" placeholder=\"\" max=\"Infinity\" min=\"-Infinity\" inputmode=\"text\" autocomplete=\"on\" id=\"number_input_2\" aria-invalid=\"false\" aria-required=\"false\" aria-label=\"Enter your age\" data-testid=\"stNumberInput-Input\" class=\"st-ae st-bc st-bd st-be st-bf st-bg st-bh st-bi st-bj st-bk st-bl st-ah st-bm st-bn st-bo st-bp st-bq st-br st-bs st-bt st-ax st-ay st-az st-bu st-b1 st-b2 st-bb st-bv st-bw\"/>\n    - fill(\"abc\")\n  - attempting fill action\n    - waiting for element to be visible, enabled and editable\n (1 sub-steps failed, 0 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Enter a non-numeric value, such as \"abc\", into the age input field with aria-label \"Enter your age\"."
+        ],
+        "runTime": 17953
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Input a numeric value below the valid age range (for example, a very low number) into the age field and verify that an appropriate validation error is displayed",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Enter a valid numeric age into the age field that falls within the acceptable range",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Fill in the other required fields for BMR calculation such as weight, height, and select any necessary options like gender",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Trigger the BMR calculation by clicking the calculate or submit button after entering all required inputs",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the calculated BMR result is displayed correctly on the page",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 9,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the completed BMR calculation to confirm the test execution",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760705465925,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704856906/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the age input field validation and BMR calculation. Verify that the age field accepts numeric input, validates age ranges, and correctly calculates BMR when combined with other user inputs.",
+    "url": "http://localhost:8501",
+    "testname": "User Input Validation - Age Field and BMR Calculation",
+    "finishedAt": 1760705533200,
+    "totalTimeElapsed": 67275,
+    "promptTokens": 4539,
+    "completionTokens": 1727,
+    "totalTokens": 6266,
+    "costEstimate": 0.00171705,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760704886776",
+    "status": "failed",
+    "progress": 80,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to http://localhost:8501.",
+        "stepStatusReason": "Open a web browser and navigate to http://localhost:8501.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Text sizes for titles and body could be more distinct."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Buttons are missing, need to check size and visibility."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in text 'a persons information' should be 'a person's information'."
+            }
+          ]
+        },
+        "runTime": 25528
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Ensure the unit conversion page is loaded and the conversion tool is visible.",
+        "stepStatusReason": "Verify that the conversion tool is visible by checking for the presence of the \"Create a Basket\" button.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the conversion tool is visible by checking for the presence of the \"Create a Basket\" button.",
+          "Completed: Verify that the conversion tool is visible by checking for the presence of the \"Create a Basket\" button."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 4,
+          "checks-failed": 5,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are not uniformly spaced, affecting overall layout."
+            },
+            {
+              "item": "Verify clear visual hierarchy (titles > subtitles > body)",
+              "status": "looks off",
+              "comment": "Hierarchy is unclear; titles need better differentiation from body text."
+            },
+            {
+              "item": "Confirm correct and brand-compliant color usage",
+              "status": "looks off",
+              "comment": "Color contrast is insufficient for readability."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Form inputs and labels misaligned, hindering usability."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around elements affects the structure."
+            }
+          ]
+        },
+        "runTime": 24250
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pass",
+        "stepDescription": "Confirm that the default unit system is set to Metric (displaying kg for weight and cm for height).",
+        "stepStatusReason": "Verify that the radio button for \"Metric (kg, cm)\" is selected.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the radio button for \"Metric (kg, cm)\" is selected.",
+          "Completed: Verify that the radio button for \"Metric (kg, cm)\" is selected."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Input fields lack consistent alignment with labels."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Uneven padding observed between input fields and labels."
+            }
+          ]
+        },
+        "runTime": 24111
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pass",
+        "stepDescription": "Enter a sample weight in kilograms (for example, 70 kg) and height in centimeters (for example, 170 cm) in the metric input fields.",
+        "stepStatusReason": "Fill the \"Enter your weight (kg)\" field with the value \"70\"., Fill the \"Enter your height (cm)\" field with the value \"170\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Fill the \"Enter your weight (kg)\" field with the value \"70\".",
+          "Completed: Fill the \"Enter your weight (kg)\" field with the value \"70\".",
+          "Processing: Fill the \"Enter your height (cm)\" field with the value \"170\".",
+          "Completed: Fill the \"Enter your height (cm)\" field with the value \"170\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "The text mentions 'meals planner' which should be 'meal planner'."
+            }
+          ]
+        },
+        "runTime": 41107
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pass",
+        "stepDescription": "Observe that the conversion tool calculates and displays the equivalent Imperial values (pounds and feet/inches) accurately.",
+        "stepStatusReason": "Verify that the equivalent Imperial values (pounds and feet/inches) are displayed on the page.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the equivalent Imperial values (pounds and feet/inches) are displayed on the page.",
+          "Completed: Verify that the equivalent Imperial values (pounds and feet/inches) are displayed on the page."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels do not align well with input fields, creating visual clutter."
+            }
+          ]
+        },
+        "runTime": 34803
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pass",
+        "stepDescription": "Switch the unit system from Metric to Imperial using the provided toggle or option control.",
+        "stepStatusReason": "Click the radio button labeled \"Imperial (lb, ft + in)\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Click the radio button labeled \"Imperial (lb, ft + in)\".",
+          "Completed: Click the radio button labeled \"Imperial (lb, ft + in)\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Input fields for weight and height misaligned with labels."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Text formatting inconsistencies in the input fields."
+            }
+          ]
+        },
+        "runTime": 33506
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pass",
+        "stepDescription": "Verify that the input fields update to display Imperial units (lb for weight and ft + in for height).",
+        "stepStatusReason": "Verify that the input field for weight displays \"lb\" as the unit., Verify that the input field for height displays \"ft\" as the unit., Verify that the input field for height displays \"in\" as the unit.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the input field for weight displays \"lb\" as the unit.",
+          "Completed: Verify that the input field for weight displays \"lb\" as the unit.",
+          "Processing: Verify that the input field for height displays \"ft\" as the unit.",
+          "Completed: Verify that the input field for height displays \"ft\" as the unit.",
+          "Processing: Verify that the input field for height displays \"in\" as the unit.",
+          "Completed: Verify that the input field for height displays \"in\" as the unit."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Padding between inputs appears inconsistent."
+            }
+          ]
+        },
+        "runTime": 55238
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pass",
+        "stepDescription": "Enter a sample weight in pounds (for example, 154 lb) and height using feet and inches (for example, 5 ft 7 in) in the Imperial input fields.",
+        "stepStatusReason": "Fill the \"Enter your weight (lb)\" field with the value \"154\"., Fill the \"Enter your height (ft)\" field with the value \"5\"., Fill the \"Enter your height (in)\" field with the value \"7\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Fill the \"Enter your weight (lb)\" field with the value \"154\".",
+          "Completed: Fill the \"Enter your weight (lb)\" field with the value \"154\".",
+          "Processing: Fill the \"Enter your height (ft)\" field with the value \"5\".",
+          "Completed: Fill the \"Enter your height (ft)\" field with the value \"5\".",
+          "Processing: Fill the \"Enter your height (in)\" field with the value \"7\".",
+          "Completed: Fill the \"Enter your height (in)\" field with the value \"7\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Verify clear visual hierarchy (titles > subtitles > body)",
+              "status": "looks off",
+              "comment": "Subtitles not clearly distinguished from body text."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels misaligned with corresponding input fields."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent margins between sections."
+            }
+          ]
+        },
+        "runTime": 50819
+      },
+      {
+        "stepNumber": 9,
+        "stepStatus": "fail",
+        "stepDescription": "Confirm that the conversion tool accurately displays the equivalent Metric values (kilograms and centimeters) based on the Imperial input.",
+        "stepStatusReason": "Timed out 5000ms waiting for expect(locator).toBeVisible()\n\nLocator: locator('div:has-text(\"70 kg\")')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n  - Expect \"to.be.visible\" with timeout 5000ms\n  - waiting for locator('div:has-text(\"70 kg\")')\n (1 sub-steps failed, 1 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Verify that the equivalent Metric values (kilograms and centimeters) are displayed on the page.",
+          "Completed: Verify that the equivalent Metric values (kilograms and centimeters) are displayed on the page.",
+          "Processing: Verify that the equivalent Metric values (kilograms and centimeters) are correctly calculated and displayed based on the Imperial input."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Input fields lack proper spacing and alignment."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent margins around inputs and sections."
+            }
+          ]
+        },
+        "runTime": 81989
+      },
+      {
+        "stepNumber": 10,
+        "stepStatus": "pending",
+        "stepDescription": "Take a screenshot of the final conversion results to confirm the successful unit conversion.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760705579558,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704886776/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the unit system conversion functionality. Verify that users can switch between Metric (kg, cm) and Imperial (lb, ft + in) units, and that the conversion calculations are accurate for weight and height inputs.",
+    "url": "http://localhost:8501",
+    "testname": "Unit System Conversion - Metric to Imperial",
+    "finishedAt": 1760705950914,
+    "totalTimeElapsed": 371356,
+    "promptTokens": 7726,
+    "completionTokens": 1596,
+    "totalTokens": 9322,
+    "costEstimate": 0.0021165,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760704906600",
+    "status": "failed",
+    "progress": 50,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open the web browser and navigate to the URL http://localhost:8501.",
+        "stepStatusReason": "Open the web browser and navigate to the URL http://localhost:8501.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button visibility and style not verified in UI."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Spelling error found: 'persons' should be 'person's'."
+            }
+          ]
+        },
+        "runTime": 20175
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Wait for the page to fully load and ensure all elements are visible.",
+        "stepStatusReason": "Verify that the \"AI Meal Planner\" heading is visible.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the \"AI Meal Planner\" heading is visible.",
+          "Completed: Verify that the \"AI Meal Planner\" heading is visible."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button for meal plan generation missing in screenshot."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Text has incorrect grammar ('a persons information')."
+            }
+          ]
+        },
+        "runTime": 22946
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pass",
+        "stepDescription": "Locate the 'Create a Basket' button on the homepage.",
+        "stepStatusReason": "Click the \"Create a Basket\" button.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Click the \"Create a Basket\" button.",
+          "Completed: Click the \"Create a Basket\" button."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are unevenly spaced, some inputs feel cramped."
+            },
+            {
+              "item": "Verify clear visual hierarchy (titles > subtitles > body)",
+              "status": "looks off",
+              "comment": "Visual hierarchy is not clear; headings need more prominence."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Padding inconsistencies between sections disrupt layout."
+            }
+          ]
+        },
+        "runTime": 21613
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pass",
+        "stepDescription": "Click the 'Create a Basket' button to initiate the meal plan generation.",
+        "stepStatusReason": "Click the 'Create a Basket' button to initiate the meal plan generation.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Inconsistent font sizes used for headings and body text."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "The calorie display is inconsistent with common numeric representations."
+            }
+          ]
+        },
+        "runTime": 10460,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pass",
+        "stepDescription": "Verify that a personalized meal plan is generated and displayed on the screen.",
+        "stepStatusReason": "Verify that the \"Your Personalized Meal Plan\" heading is visible., Verify that the \"Calories for Morning\" text is visible., Verify that the \"Calories for Lunch\" text is visible., Verify that the \"Calories for Dinner\" text is visible.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the \"Your Personalized Meal Plan\" heading is visible.",
+          "Completed: Verify that the \"Your Personalized Meal Plan\" heading is visible.",
+          "Processing: Verify that the \"Calories for Morning\" text is visible.",
+          "Completed: Verify that the \"Calories for Morning\" text is visible.",
+          "Processing: Verify that the \"Calories for Lunch\" text is visible.",
+          "Completed: Verify that the \"Calories for Lunch\" text is visible.",
+          "Processing: Verify that the \"Calories for Dinner\" text is visible.",
+          "Completed: Verify that the \"Calories for Dinner\" text is visible."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are misaligned with inconsistent spacing."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "The calorie numbers are displayed unusually high for an intake."
+            }
+          ]
+        },
+        "runTime": 70608
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "fail",
+        "stepDescription": "Confirm that the meal plan includes separate items for breakfast, lunch, and dinner.",
+        "stepStatusReason": "Timed out 5000ms waiting for expect(locator).toBeVisible()\n\nLocator: locator('table[role=\"grid\"] td').filter({ hasText: '0 coffee' })\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n  - Expect \"to.be.visible\" with timeout 5000ms\n  - waiting for locator('table[role=\"grid\"] td').filter({ hasText: '0 coffee' })\n (1 sub-steps failed, 3 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Verify that the text \"Calories for Morning\" is visible.",
+          "Completed: Verify that the text \"Calories for Morning\" is visible.",
+          "Processing: Verify that the text \"Calories for Lunch\" is visible.",
+          "Completed: Verify that the text \"Calories for Lunch\" is visible.",
+          "Processing: Verify that the text \"Calories for Dinner\" is visible.",
+          "Completed: Verify that the text \"Calories for Dinner\" is visible.",
+          "Processing: Verify that the text \"Morning 0 coffee\" is visible."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Verify clear visual hierarchy (titles > subtitles > body)",
+              "status": "looks off",
+              "comment": "Headings do not distinctly separate sections."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Calories shown are inconsistent with requirements."
+            }
+          ]
+        },
+        "runTime": 89119
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Check that calorie calculations are displayed correctly within the meal plan.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Ensure that the meal plan generation was executed using the knapsack algorithm approach.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 9,
+        "stepStatus": "pending",
+        "stepDescription": "Scroll down the page if necessary to view all parts of the meal plan.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 10,
+        "stepStatus": "pending",
+        "stepDescription": "Take a screenshot of the completed meal plan and calorie display to document the successful test.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760705976619,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704906600/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the 'Create a Basket' button functionality and meal plan generation. Verify that clicking the button generates a personalized meal plan with breakfast, lunch, and dinner items using the knapsack algorithm, and displays calorie calculations correctly.",
+    "url": "http://localhost:8501",
+    "testname": "Meal Planning Algorithm - Create Basket Button",
+    "finishedAt": 1760706211547,
+    "totalTimeElapsed": 234928,
+    "promptTokens": 10008,
+    "completionTokens": 4011,
+    "totalTokens": 14019,
+    "costEstimate": 0.0039077999999999995,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760704935819",
+    "status": "failed",
+    "progress": 25,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open the web browser and navigate to the URL http://localhost:8501",
+        "stepStatusReason": "Open the web browser and navigate to the URL http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 4,
+          "checks-failed": 5,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Input fields are misaligned; inconsistent spacing within sections."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button styles vary, impacting overall consistency."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels and inputs lack alignment, affecting usability."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'based' should be 'based'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding between sections disrupts layout."
+            }
+          ]
+        },
+        "runTime": 27103
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Wait for the meal plan page to load completely, ensuring dynamic content is visible",
+        "stepStatusReason": "Verify that the text \"AI Meal Planner\" is visible on the page., Verify that the text \"Enter your information:\" is visible on the page., Verify that the text \"Create a Basket\" is visible on the page., Verify that the text \"Your daily intake needs to have: 5.0 calories\" is visible on the page.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the text \"AI Meal Planner\" is visible on the page.",
+          "Completed: Verify that the text \"AI Meal Planner\" is visible on the page.",
+          "Processing: Verify that the text \"Enter your information:\" is visible on the page.",
+          "Completed: Verify that the text \"Enter your information:\" is visible on the page.",
+          "Processing: Verify that the text \"Create a Basket\" is visible on the page.",
+          "Completed: Verify that the text \"Create a Basket\" is visible on the page.",
+          "Processing: Verify that the text \"Your daily intake needs to have: 5.0 calories\" is visible on the page.",
+          "Completed: Verify that the text \"Your daily intake needs to have: 5.0 calories\" is visible on the page."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 4,
+          "checks-failed": 5,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are misaligned and crowded."
+            },
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Font sizes and styles are inconsistent."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels are not properly aligned with inputs."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'a persons information'; should be 'person's'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding within form elements."
+            }
+          ]
+        },
+        "runTime": 77979
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "fail",
+        "stepDescription": "Verify that the displayed meal plan includes the correct calorie percentage for breakfast at 50%",
+        "stepStatusReason": "Timed out 5000ms waiting for expect(locator).toBeVisible()\n\nLocator: getByText('50% calories for breakfast')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n  - Expect \"to.be.visible\" with timeout 5000ms\n  - waiting for getByText('50% calories for breakfast')\n (1 sub-steps failed, 0 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Verify that the text \"50% calories for breakfast\" is visible on the page."
+        ],
+        "runTime": 43732
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the displayed meal plan includes the correct calorie percentage for lunch at 33%",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the displayed meal plan includes the correct calorie percentage for dinner at 17%",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Check that the food items are organized into three distinct columns corresponding to breakfast, lunch, and dinner",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Confirm that the food items in each column are appropriately categorized under the correct meal type",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the completed meal plan page to ensure all elements are correctly displayed",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760706292662,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704935819/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the meal plan display and calorie distribution. Verify that the generated meal plan shows breakfast (50%), lunch (33%), and dinner (17%) calorie distribution correctly, and that the food items are properly categorized and displayed in the three-column layout.",
+    "url": "http://localhost:8501",
+    "testname": "Meal Plan Display - Calorie Distribution and Layout",
+    "finishedAt": 1760706441484,
+    "totalTimeElapsed": 148822,
+    "promptTokens": 11705,
+    "completionTokens": 1359,
+    "totalTokens": 13064,
+    "costEstimate": 0.00257115,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760704971847",
+    "status": "failed",
+    "progress": 14,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to the URL http://localhost:8501",
+        "stepStatusReason": "Open a web browser and navigate to the URL http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Text font sizes vary; headings need to stand out more."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button style is inconsistent with other UI elements."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Spelling error in 'persons'; should be 'person's'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent margin spacing between form fields."
+            }
+          ]
+        },
+        "runTime": 15101
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "fail",
+        "stepDescription": "Locate and confirm that the 'Generate Meal Plan' button is visible on the page",
+        "stepStatusReason": "Cannot find the 'Generate Meal Plan' button on the page.",
+        "isScreenShotcaptured": false,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are misaligned; spacing between inputs is inconsistent."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Missing 'Generate Meal Plan' button visibility, affecting usability."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels are less visible against the background, impairing readability."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding between sections disrupts the layout."
+            }
+          ]
+        },
+        "summaryText": [
+          "Step failed: Cannot find the 'Generate Meal Plan' button on the page."
+        ],
+        "runTime": 11242
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pending",
+        "stepDescription": "Click the 'Generate Meal Plan' button to initiate the meal plan generation",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Wait for the system to trigger the Groq API integration with the Llama-3 70B model",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that creative meal names, detailed descriptions, and nutritional insights are displayed for breakfast, lunch, and dinner",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Confirm that the integration with the Groq API and Llama-3 70B is reflected in the generated meal plan output",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the completed meal plan display to validate the test result",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760706467275,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704971847/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the 'Generate Meal Plan' button and AI-powered meal descriptions. Verify that clicking this button triggers the Groq API integration with Llama-3 70B model to generate creative meal names, descriptions, and nutritional insights for breakfast, lunch, and dinner.",
+    "url": "http://localhost:8501",
+    "testname": "AI Integration - Generate Meal Plan Button",
+    "finishedAt": 1760706493629,
+    "totalTimeElapsed": 26354,
+    "promptTokens": 12945,
+    "completionTokens": 1859,
+    "totalTokens": 14804,
+    "costEstimate": 0.00305715,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760704994958",
+    "status": "failed",
+    "progress": 17,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to the URL http://localhost:8501 to access the meal description generation page.",
+        "stepStatusReason": "Open a web browser and navigate to the URL http://localhost:8501 to access the meal description generation page.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button is missing; not available for review."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'persons'; should be 'person's'."
+            }
+          ]
+        },
+        "runTime": 15100
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "fail",
+        "stepDescription": "Review the displayed meal descriptions to confirm the presence of creative and engaging meal names.",
+        "stepStatusReason": "locator._expect: Error: strict mode violation: locator('div.element-container') resolved to 15 elements:\n    1) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'AI Meal Planner' }).first()\n    2) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka locator('.st-emotion-cache-1n76uvr > div:nth-child(2)')\n    3) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'This is a AI based meal' }).first()\n    4) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'Powered by Llama-3 70B' }).first()\n    5) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka locator('div:nth-child(5)')\n    6) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'Enter your information:' }).first()\n    7) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'Enter your name' }).first()\n    8) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'Enter your age' }).first()\n    9) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'Preferred units:Metric (kg,' }).first()\n    10) <div width=\"704\" data-stale=\"false\" data-testid=\"element-container\" class=\"element-container st-emotion-cache-1vxmjmh e1f1d6gn4\">…</div> aka getByTestId('stVerticalBlock').locator('div').filter({ hasText: 'Enter your weight (kg)' }).first()\n    ...\n\nCall log:\n  - Expect \"to.have.text\" with timeout 5000ms\n  - waiting for locator('div.element-container')\n (1 sub-steps failed, 0 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Verify the presence of meal descriptions with creative and engaging names by checking if any text elements contain meal names."
+        ],
+        "runTime": 18289
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pending",
+        "stepDescription": "Examine each meal description to verify that it includes detailed ingredient descriptions and creative narrative elements.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Check that each meal description provides nutritional insights, such as calorie counts or nutrient benefits.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Ensure that the length of each meal description is within the specified range of 100 to 150 words.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the generated meal descriptions to document that they meet the quality and format criteria.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760706534272,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760704994958/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the AI-generated meal descriptions quality and format. Verify that the AI responses include creative meal names, ingredient descriptions, nutritional insights, and follow the specified format of 100-150 words per meal description.",
+    "url": "http://localhost:8501",
+    "testname": "AI Response Quality - Meal Descriptions Format",
+    "finishedAt": 1760706567666,
+    "totalTimeElapsed": 33394,
+    "promptTokens": 14644,
+    "completionTokens": 2143,
+    "totalTokens": 16787,
+    "costEstimate": 0.0034824,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760705017518",
+    "status": "passed",
+    "progress": 100,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to the URL http://localhost:8501.",
+        "stepStatusReason": "Open a web browser and navigate to the URL http://localhost:8501.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 4,
+          "checks-failed": 5,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are not well aligned, resulting in uneven spacing."
+            },
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Inconsistent font sizes and styles used across headings and body text."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Buttons are visually inconsistent in size and shape."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'persons' should be 'person's'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding between sections affecting readability."
+            }
+          ]
+        },
+        "runTime": 16546
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Wait for the page to fully load and display the gender selection radio buttons.",
+        "stepStatusReason": "Wait for the page to fully load and display the gender selection radio buttons.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are not consistently aligned; radio buttons need better spacing."
+            },
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Inconsistent font sizes and styles observed in headings and body text."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Form labels are misaligned with their inputs."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around form elements and text."
+            }
+          ]
+        },
+        "runTime": 10911,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pass",
+        "stepDescription": "Locate the 'Male' radio button option within the gender selection form.",
+        "stepStatusReason": "Click the 'Male' radio button option within the gender selection form.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Click the 'Male' radio button option within the gender selection form.",
+          "Completed: Click the 'Male' radio button option within the gender selection form."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around form elements."
+            }
+          ]
+        },
+        "runTime": 44418
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pass",
+        "stepDescription": "Select the 'Male' radio button and ensure the option is properly marked as chosen.",
+        "stepStatusReason": "Verify that the 'Male' radio button is marked as chosen.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the 'Male' radio button is marked as chosen.",
+          "Completed: Verify that the 'Male' radio button is marked as chosen."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent margins between gender selection and other inputs."
+            }
+          ]
+        },
+        "runTime": 21283
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pass",
+        "stepDescription": "Check that the selection of 'Male' is recorded correctly and that the BMR calculation updates appropriately based on this selection.",
+        "stepStatusReason": "Verify that the text \"Your daily intake needs to have: 5.0 calories\" is visible.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the text \"Your daily intake needs to have: 5.0 calories\" is visible.",
+          "Completed: Verify that the text \"Your daily intake needs to have: 5.0 calories\" is visible."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent spacing between different form sections."
+            }
+          ]
+        },
+        "runTime": 20896
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pass",
+        "stepDescription": "Locate the 'Female' radio button option within the gender selection form.",
+        "stepStatusReason": "Click the 'Female' radio button option within the gender selection form.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Click the 'Female' radio button option within the gender selection form.",
+          "Completed: Click the 'Female' radio button option within the gender selection form."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Padding around gender options is inconsistent."
+            }
+          ]
+        },
+        "runTime": 34138
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pass",
+        "stepDescription": "Select the 'Female' radio button and ensure that this option is now chosen.",
+        "stepStatusReason": "Verify that the 'Female' radio button is marked as chosen.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the 'Female' radio button is marked as chosen.",
+          "Completed: Verify that the 'Female' radio button is marked as chosen."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Text appears inconsistent in weight and clarity."
+            }
+          ]
+        },
+        "runTime": 20960
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pass",
+        "stepDescription": "Verify that the selection of 'Female' is recorded correctly and that the BMR calculation value adjusts based on the new selection.",
+        "stepStatusReason": "Verify that the text \"Your daily intake needs to have: -161.0 calories\" is visible.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the text \"Your daily intake needs to have: -161.0 calories\" is visible.",
+          "Completed: Verify that the text \"Your daily intake needs to have: -161.0 calories\" is visible."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent margins between input fields and labels."
+            }
+          ]
+        },
+        "runTime": 23722
+      },
+      {
+        "stepNumber": 9,
+        "stepStatus": "pass",
+        "stepDescription": "Capture a screenshot of the final state to verify that the gender selection and BMR calculation are updated correctly.",
+        "stepStatusReason": "Capture a screenshot of the final state to verify that the gender selection and BMR calculation are updated correctly.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button 'Create a Basket' is not easy to spot."
+            }
+          ]
+        },
+        "runTime": 9590,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760706605119,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760705017518/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the gender selection radio buttons functionality. Verify that users can select between 'Male' and 'Female' options, that the selection is properly recorded, and that it affects the BMR calculation correctly.",
+    "url": "http://localhost:8501",
+    "testname": "UI Interaction - Gender Selection Radio Buttons",
+    "finishedAt": 1760706807593,
+    "totalTimeElapsed": 202474,
+    "promptTokens": 17010,
+    "completionTokens": 1600,
+    "totalTokens": 18610,
+    "costEstimate": 0.0035115,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760705036387",
+    "status": "failed",
+    "progress": 63,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to the URL http://localhost:8501",
+        "stepStatusReason": "Open a web browser and navigate to the URL http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements appear misaligned, affecting overall layout."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Form inputs lack proper alignment with labels."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Spelling error in description ('persons' should be 'person's')."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around sections."
+            }
+          ]
+        },
+        "runTime": 14774
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Confirm that the overall page layout is displayed correctly with proper spacing and alignment",
+        "stepStatusReason": "Verify that the heading \"AI Meal Planner\" is visible on the page.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the heading \"AI Meal Planner\" is visible on the page.",
+          "Completed: Verify that the heading \"AI Meal Planner\" is visible on the page."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Some elements are misaligned; needs adjustment."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels are not properly aligned with inputs."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "'based' should be 'based on' in description."
+            }
+          ]
+        },
+        "runTime": 21258
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pass",
+        "stepDescription": "Check that the dark theme styling is applied across the application interface",
+        "stepStatusReason": "Verify that the dark theme styling is applied by checking if the background color of the main container has a dark color value.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that the dark theme styling is applied by checking if the background color of the main container has a dark color value.",
+          "Completed: Verify that the dark theme styling is applied by checking if the background color of the main container has a dark color value."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Spelling error in 'a persons information'; should be 'a person's information'."
+            }
+          ]
+        },
+        "runTime": 56757
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pass",
+        "stepDescription": "Verify that the meal plans are arranged in a three-column layout as expected",
+        "stepStatusReason": "Verify that there are three columns in the layout by checking the number of elements with the class \"element-container\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that there are three columns in the layout by checking the number of elements with the class \"element-container\".",
+          "Completed: Verify that there are three columns in the layout by checking the number of elements with the class \"element-container\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Buttons are missing in the screenshot for review."
+            },
+            {
+              "item": "Verify presence and clarity of images and icons",
+              "status": "looks off",
+              "comment": "No meal plan images are present in the layout."
+            }
+          ]
+        },
+        "runTime": 28335
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pass",
+        "stepDescription": "Inspect that all elements are properly aligned and no overlaps or misalignments are present",
+        "stepStatusReason": "Verify that each element's bounding box does not intersect with others by checking their positions and dimensions.",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Verify that there are no overlapping elements by checking if each element's bounding box does not intersect with others.",
+          "Validation failed: Verify that there are no overlapping elements by checking if each element's bounding box does not intersect with others. - will retry in 2 * 100ms",
+          "Validation failed: Verify that there are no overlapping elements by checking if each element's bounding box does not intersect with others. - will retry in 3 * 100ms",
+          "Processing: Verify that each element's bounding box does not intersect with others by checking their positions and dimensions.",
+          "Completed: Verify that each element's bounding box does not intersect with others by checking their positions and dimensions."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels and inputs are not vertically aligned consistently."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around form sections."
+            }
+          ]
+        },
+        "runTime": 44601
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "fail",
+        "stepDescription": "Ensure all interactive elements and content are visible on the page",
+        "stepStatusReason": "Maximum sub-steps limit (15) exceeded - possible infinite loop or complex step",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Verify that all interactive elements such as buttons, inputs, and radio buttons are visible on the page.",
+          "Completed: Verify that all interactive elements such as buttons, inputs, and radio buttons are visible on the page.",
+          "Processing: Verify that the text \"Enter your information:\" is visible on the page.",
+          "Completed: Verify that the text \"Enter your information:\" is visible on the page.",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms",
+          "Processing: Verify that the text \"Enter your name\" is visible on the page.",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 1 * 100ms",
+          "Validation failed: Verify that the text \"Enter your name\" is visible on the page. - will retry in 2 * 100ms"
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 7,
+          "checks-failed": 2,
+          "checks-results": [
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Buttons lack consistent size and shape."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Padding around elements is unequal."
+            }
+          ]
+        },
+        "runTime": 162844
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Adjust the window size or use scrolling to test the responsive design for different screen sizes",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the final page layout to document the completed design verification",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760706838029,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760705036387/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the page layout and responsive design. Verify that the application displays correctly with proper spacing, dark theme styling, three-column layout for meal plans, and that all elements are properly aligned and visible on the page.",
+    "url": "http://localhost:8501",
+    "testname": "UI Layout - Page Design and Responsive Layout",
+    "finishedAt": 1760707166682,
+    "totalTimeElapsed": 328653,
+    "promptTokens": 20219,
+    "completionTokens": 1698,
+    "totalTokens": 21917,
+    "costEstimate": 0.0040516499999999995,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760705072725",
+    "status": "failed",
+    "progress": 27,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to the URL http://localhost:8501",
+        "stepStatusReason": "Open a web browser and navigate to the URL http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are misaligned; spacing needs adjustment."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Input labels are not properly aligned with the fields."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Spelling error in 'persons'; should be 'person's'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding between sections."
+            }
+          ]
+        },
+        "runTime": 13906
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Locate the user input form on the landing page for error handling tests",
+        "stepStatusReason": "Fill the input field with aria-label \"Enter your name\" with the text \"Test User\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Locate the input field with aria-label \"Enter your name\" and focus on it.",
+          "Validation failed: Locate the input field with aria-label \"Enter your name\" and focus on it. - will retry in 1 * 100ms",
+          "Validation failed: Locate the input field with aria-label \"Enter your name\" and focus on it. - will retry in 2 * 100ms",
+          "Processing: Fill the input field with aria-label \"Enter your name\" with the text \"Test User\".",
+          "Completed: Fill the input field with aria-label \"Enter your name\" with the text \"Test User\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Input fields are misaligned with text labels."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels are not clearly associated with their respective inputs."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding around input fields."
+            }
+          ]
+        },
+        "runTime": 48289
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pass",
+        "stepDescription": "Enter a negative number into the input field to test boundary conditions",
+        "stepStatusReason": "Fill the input field with aria-label \"Enter your age\" with the value \"-1\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Fill the input field with aria-label \"Enter your age\" with the value \"-1\".",
+          "Validation failed: Fill the input field with aria-label \"Enter your age\" with the value \"-1\". - will retry in 1 * 100ms",
+          "Completed: Fill the input field with aria-label \"Enter your age\" with the value \"-1\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Input field for age is misaligned with surrounding text."
+            }
+          ]
+        },
+        "runTime": 32235
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "fail",
+        "stepDescription": "Submit the form and observe the application response for negative values",
+        "stepStatusReason": "Timed out 5000ms waiting for expect(locator).toBeVisible()\n\nLocator: locator('div:has-text(\"Invalid age value\")')\nExpected: visible\nReceived: <element(s) not found>\nCall log:\n  - Expect \"to.be.visible\" with timeout 5000ms\n  - waiting for locator('div:has-text(\"Invalid age value\")')\n (1 sub-steps failed, 1 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Press the \"Enter\" key to submit the form.",
+          "Completed: Press the \"Enter\" key to submit the form.",
+          "Processing: Verify that the application displays an error message or handles the negative age value appropriately."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 8,
+          "checks-failed": 1,
+          "checks-results": [
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Input field for age misaligned with label."
+            }
+          ]
+        },
+        "runTime": 56303
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Enter zero in the input field to simulate a zero value edge case",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Submit the form and verify that an appropriate error message for zero value is displayed",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Input an extremely large number into the relevant field to test upper limits",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Submit the form and check that the application handles the large number gracefully with a clear error notification",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 9,
+        "stepStatus": "pending",
+        "stepDescription": "Clear the required field and attempt to submit the form to test missing input scenarios",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 10,
+        "stepStatus": "pending",
+        "stepDescription": "Confirm that the appropriate validation error is displayed for the missing required field",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 11,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the error messages to confirm consistent error handling behavior",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760707216700,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760705072725/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test error handling for invalid user inputs. Verify that the application handles edge cases like negative values, zero values, extremely large numbers, and missing required fields gracefully without crashing or producing invalid results.",
+    "url": "http://localhost:8501",
+    "testname": "Error Handling - Invalid User Inputs",
+    "finishedAt": 1760707367445,
+    "totalTimeElapsed": 150745,
+    "promptTokens": 22205,
+    "completionTokens": 1580,
+    "totalTokens": 23785,
+    "costEstimate": 0.00427875,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760705100501",
+    "status": "failed",
+    "progress": 13,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to http://localhost:8501.",
+        "stepStatusReason": "Open a web browser and navigate to http://localhost:8501.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 4,
+          "checks-failed": 5,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Form elements are misaligned and lack consistent spacing."
+            },
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Inconsistent font sizes and weights used for body text."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button styles differ from standard UI patterns."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'persons' instead of 'person's' detected."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Insufficient padding around input fields."
+            }
+          ]
+        },
+        "runTime": 14426
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "fail",
+        "stepDescription": "Trigger a Groq API failure scenario to simulate an API error.",
+        "stepStatusReason": "Cannot simulate an API error as there is no visible option or control to trigger a Groq API failure scenario in the current DOM.",
+        "isScreenShotcaptured": false,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Input fields are misaligned from the title."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels are unclear and not consistently aligned with inputs."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'persons' should be 'person's'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent margins around the input sections."
+            }
+          ]
+        },
+        "summaryText": [
+          "Step failed: Cannot simulate an API error as there is no visible option or control to trigger a Groq API failure scenario in the current DOM."
+        ],
+        "runTime": 9123
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "pending",
+        "stepDescription": "Simulate a network timeout condition to test how the application responds to slow or unresponsive network connections.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Introduce an invalid API response from the Groq API to assess error handling.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the application displays appropriate error messages for each error scenario.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Ensure that the application remains functional and does not crash despite the API failures.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Scroll through the page if needed to confirm all error messages are visible.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a screenshot of the final page state to validate the test outcome.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760707403393,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760705100501/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test API error handling and network failure scenarios. Verify that the application handles Groq API failures, network timeouts, and invalid API responses gracefully by displaying appropriate error messages without crashing the application.",
+    "url": "http://localhost:8501",
+    "testname": "Error Handling - API Failures and Network Issues",
+    "finishedAt": 1760707426951,
+    "totalTimeElapsed": 23558,
+    "promptTokens": 23524,
+    "completionTokens": 1670,
+    "totalTokens": 25194,
+    "costEstimate": 0.004530599999999999,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760705129054",
+    "status": "failed",
+    "progress": 17,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Launch a web browser and navigate to http://localhost:8501.",
+        "stepStatusReason": "Launch a web browser and navigate to http://localhost:8501.",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Elements are not evenly spaced in the form."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Submit button is smaller than expected."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'persons' should be 'person's'."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Padding is inconsistent between sections."
+            }
+          ]
+        },
+        "runTime": 14511
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Enter a user profile with a very young age (e.g., 1 year old) along with extremely low weight and height values into the respective fields.",
+        "stepStatusReason": "Fill the \"Enter your age\" field with the value \"1\"., Fill the \"Enter your weight (kg)\" field with the value \"0.01\"., Fill the \"Enter your height (cm)\" field with the value \"0.01\".",
+        "isScreenShotcaptured": true,
+        "summaryText": [
+          "Processing: Fill the \"Enter your age\" field with the value \"1\".",
+          "Completed: Fill the \"Enter your age\" field with the value \"1\".",
+          "Processing: Fill the \"Enter your weight (kg)\" field with the value \"0.01\".",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with the value \"0.01\". - will retry in 1 * 100ms",
+          "Completed: Fill the \"Enter your weight (kg)\" field with the value \"0.01\".",
+          "Processing: Fill the \"Enter your height (cm)\" field with the value \"0.01\".",
+          "Completed: Fill the \"Enter your height (cm)\" field with the value \"0.01\"."
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Font sizes may not be consistent, especially in input areas."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Buttons are not visible; potential size issues."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Some labels may not align well with their inputs."
+            },
+            {
+              "item": "Ensure consistent padding and margins throughout",
+              "status": "looks off",
+              "comment": "Inconsistent padding between input fields."
+            }
+          ]
+        },
+        "runTime": 63953
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "fail",
+        "stepDescription": "Submit the profile form to trigger the BMR calculation.",
+        "stepStatusReason": "Sub-step execution validation failed - the action did not produce the expected outcome (1 sub-steps failed, 0 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Press the \"Enter\" key to apply the height value and submit the profile form.",
+          "Validation failed: Press the \"Enter\" key to apply the height value and submit the profile form. - will retry in 1 * 100ms",
+          "Validation failed: Press the \"Enter\" key to apply the height value and submit the profile form. - will retry in 2 * 100ms",
+          "Validation failed: Press the \"Enter\" key to apply the height value and submit the profile form. - will retry in 3 * 100ms",
+          "Validation failed: Press the \"Enter\" key to apply the height value and submit the profile form. - will retry in 4 * 100ms",
+          "Validation failed: Press the \"Enter\" key to apply the height value and submit the profile form. - will retry in 5 * 100ms",
+          "Validation failed: Press the \"Enter\" key to apply the height value and submit the profile form. - will retry in 6 * 100ms"
+        ],
+        "runTime": 49182
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the calculated BMR and the generated meal plan are valid for the extreme young profile.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Clear the form or reset the profile data to prepare for the next test scenario.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Enter a user profile with an extremely old age (e.g., 120 years old) along with realistic weight and height values.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Submit the form to compute the BMR for the older profile.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the application correctly calculates BMR and produces a valid meal plan for the very old profile.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 9,
+        "stepStatus": "pending",
+        "stepDescription": "Enter a user profile with extreme weight and height values (e.g., extremely high weight or extremely low height) to test additional boundary conditions.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 10,
+        "stepStatus": "pending",
+        "stepDescription": "Submit the profile form and ensure that the BMR calculation remains correct without generating an invalid meal plan.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 11,
+        "stepStatus": "pending",
+        "stepDescription": "Review and verify all displayed calculations and meal plan details to ensure proper handling of edge cases.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 12,
+        "stepStatus": "pending",
+        "stepDescription": "Take a screenshot of the final state to document that all extreme user profile cases were processed successfully.",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760707465504,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760705129054/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test edge cases for extreme user profiles. Verify that the application handles extreme user profiles like very young age, very old age, extremely low/high weight and height values, and calculates BMR correctly for these edge cases without producing invalid meal plans.",
+    "url": "http://localhost:8501",
+    "testname": "Edge Cases - Extreme User Profiles",
+    "finishedAt": 1760707593160,
+    "totalTimeElapsed": 127656,
+    "promptTokens": 25573,
+    "completionTokens": 1943,
+    "totalTokens": 27516,
+    "costEstimate": 0.00500175,
+    "isGeneratingReport": false
+  },
+  {
+    "id": "test_1760705149766",
+    "status": "failed",
+    "progress": 25,
+    "stepResults": [
+      {
+        "stepNumber": 1,
+        "stepStatus": "pass",
+        "stepDescription": "Open a web browser and navigate to the URL http://localhost:8501",
+        "stepStatusReason": "Open a web browser and navigate to the URL http://localhost:8501",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Typography for 'Powered by' is smaller and less visible."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button styles need consistency across options."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "'persons' should be 'person's' for grammatical accuracy."
+            }
+          ]
+        },
+        "runTime": 19140
+      },
+      {
+        "stepNumber": 2,
+        "stepStatus": "pass",
+        "stepDescription": "Wait until the main page loads completely and all primary elements become visible",
+        "stepStatusReason": "Wait until the main page loads completely and all primary elements become visible",
+        "isScreenShotcaptured": true,
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 5,
+          "checks-failed": 4,
+          "checks-results": [
+            {
+              "item": "Check alignment and spacing of all elements",
+              "status": "looks off",
+              "comment": "Spacing between elements is inconsistent."
+            },
+            {
+              "item": "Confirm correct and brand-compliant color usage",
+              "status": "looks off",
+              "comment": "Text color lacks contrast against the background."
+            },
+            {
+              "item": "Review button size, shape, and style consistency",
+              "status": "looks off",
+              "comment": "Button styles are inconsistent with UI guidelines."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "'persons' should be 'person's' in the description."
+            }
+          ]
+        },
+        "runTime": 12596,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 3,
+        "stepStatus": "fail",
+        "stepDescription": "Enter your personal information including age, weight, height, and any other required details in the provided fields",
+        "stepStatusReason": "Sub-step execution validation failed - the action did not produce the expected outcome (1 sub-steps failed, 2 executed, 0 skipped)",
+        "isScreenShotcaptured": false,
+        "summaryText": [
+          "Processing: Fill the \"Enter your name\" field with your name.",
+          "Completed: Fill the \"Enter your name\" field with your name.",
+          "Processing: Fill the \"Enter your age\" field with your age.",
+          "Completed: Fill the \"Enter your age\" field with your age.",
+          "Processing: Fill the \"Enter your weight (kg)\" field with your weight.",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with your weight. - will retry in 1 * 100ms",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with your weight. - will retry in 2 * 100ms",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with your weight. - will retry in 3 * 100ms",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with your weight. - will retry in 4 * 100ms",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with your weight. - will retry in 5 * 100ms",
+          "Validation failed: Fill the \"Enter your weight (kg)\" field with your weight. - will retry in 6 * 100ms"
+        ],
+        "uiReviewResults": {
+          "total-checks-performed": 9,
+          "checks-passed": 6,
+          "checks-failed": 3,
+          "checks-results": [
+            {
+              "item": "Ensure consistent and appropriate typography",
+              "status": "looks off",
+              "comment": "Text sizes and styles are inconsistent across sections."
+            },
+            {
+              "item": "Check visibility and alignment of form inputs and labels",
+              "status": "looks off",
+              "comment": "Labels don't align well with corresponding input fields."
+            },
+            {
+              "item": "Check for correct spelling and accurate content placement",
+              "status": "looks off",
+              "comment": "Typo in 'person's' needs correction."
+            }
+          ]
+        },
+        "runTime": 68574
+      },
+      {
+        "stepNumber": 4,
+        "stepStatus": "pending",
+        "stepDescription": "Submit the personal information by clicking the button to calculate your Basal Metabolic Rate (BMR)",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 5,
+        "stepStatus": "pending",
+        "stepDescription": "Verify that the calculated BMR is displayed correctly on the page and meets expected criteria",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 6,
+        "stepStatus": "pending",
+        "stepDescription": "Initiate the generation of the meal basket by clicking the button designed for meal plan creation",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 7,
+        "stepStatus": "pending",
+        "stepDescription": "Confirm that AI-powered meal descriptions are populated and clearly visible as part of the meal basket",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      },
+      {
+        "stepNumber": 8,
+        "stepStatus": "pending",
+        "stepDescription": "Capture a final screenshot of the completed meal plan generation to verify the end-to-end workflow",
+        "stepStatusReason": "awaiting status reason rationale",
+        "isScreenShotcaptured": false,
+        "summaryText": []
+      }
+    ],
+    "startedAt": 1760707625985,
+    "screenshotDir": "/Users/apple/Desktop/Office/demo-projects/AI-Meal-Planner/.geck/test-metadata/test_1760705149766/screenshots",
+    "isMarkDownReport": true,
+    "stepsSummary": "Test the complete end-to-end user journey from initial page load to final meal plan generation. Verify that a user can successfully complete the entire workflow: enter personal information, calculate BMR, generate meal basket, and receive AI-powered meal descriptions.",
+    "url": "http://localhost:8501",
+    "testname": "End-to-End - Complete User Journey",
+    "finishedAt": 1760707726305,
+    "totalTimeElapsed": 100320,
+    "promptTokens": 27271,
+    "completionTokens": 1318,
+    "totalTokens": 28589,
+    "costEstimate": 0.004881449999999999,
+    "isGeneratingReport": false
+  }
+]

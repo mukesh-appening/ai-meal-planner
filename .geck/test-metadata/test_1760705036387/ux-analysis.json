@@ -1,0 +1,165 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Launch & Landing – open http://localhost:8501",
+        "stepStatus": "pass",
+        "details": [
+          "Site consistently loads, but UI review flags multiple visual issues (mis-alignment, inconsistent typography, spelling errors)."
+        ]
+      },
+      {
+        "title": "Name input field",
+        "stepStatus": "fail",
+        "details": [
+          "Automation could not locate the field labelled “Enter your name”.",
+          "Looped retries hit max-sub-step limit. Indicates either element missing or wrong selector / label.",
+          "Blocks all follow-up name-field tests (special characters, long strings, etc.)."
+        ]
+      },
+      {
+        "title": "Age input & BMR calculation",
+        "stepStatus": "fail",
+        "details": [
+          "Field visible, but entering non-numeric text into input[type=number] throws error – poor validation messaging.",
+          "Subsequent steps (range checks, full BMR flow) never executed."
+        ]
+      },
+      {
+        "title": "Unit conversion tool (Metric ⇄ Imperial)",
+        "stepStatus": "fail",
+        "details": [
+          "User can toggle units and enter weights/heights, but reverse conversion (Imperial → Metric) never surfaces computed results – timeout waiting for ‘70 kg’.",
+          "Visual review calls out severe spacing / contrast problems throughout conversion UI."
+        ]
+      },
+      {
+        "title": "Create a Basket → Meal-plan generation",
+        "stepStatus": "fail",
+        "details": [
+          "Button clickable and meal-plan header appears, but verifier can’t find individual meal items (e.g., ‘0 coffee’).",
+          "Calorie numbers look unrealistic (e.g., 5.0 calories total). Indicates logic bug or placeholder data."
+        ]
+      },
+      {
+        "title": "Meal-plan calorie-split display (50/33/17 %)",
+        "stepStatus": "fail",
+        "details": [
+          "Automation can’t locate expected ‘50% calories for breakfast’ text.",
+          "Three-column layout test blocked."
+        ]
+      },
+      {
+        "title": "Generate Meal Plan (AI, Llama-3 70B)",
+        "stepStatus": "fail",
+        "details": [
+          "Button not found at all – likely missing from DOM or hidden in viewport.",
+          "No AI output displayed, so quality checks abort."
+        ]
+      },
+      {
+        "title": "Meal-description quality audit",
+        "stepStatus": "fail",
+        "details": [
+          "Strict locator resolves to 15 elements – page too generic / missing specific hooks to identify description blocks.",
+          "Creative copy and nutritional insights not detected."
+        ]
+      },
+      {
+        "title": "Overall UI layout & responsiveness",
+        "stepStatus": "fail",
+        "details": [
+          "Dark theme detected, three columns present, but test stalls while re-verifying visibility of ‘Enter your name’.",
+          "Indicates flaky visibility or DOM updates after initial render."
+        ]
+      },
+      {
+        "title": "Gender radio buttons",
+        "stepStatus": "pass",
+        "details": [
+          "Only end-to-end flow that fully passed: user can toggle Male/Female and BMR value updates (though numbers are suspicious: 5.0 and -161 calories).",
+          "Visual issues (padding, button visibility) still logged."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Initial curiosity ➜ quick visual discomfort (mis-alignment, typos) ➜ frustration when basic inputs like Name are missing ➜ rising doubt as key actions (Generate Meal Plan, conversions) fail or give nonsensical values ➜ brief relief when gender toggle works ➜ overall loss of confidence and abandonment.",
+  "qualitative_opportunities": [
+    {
+      "area": "Missing / hard-to-find core inputs & buttons",
+      "why_it_matters": "Users cannot progress when essential controls (Name field, Generate Meal Plan button) are absent or mislabeled, leading to task abandonment.",
+      "next_actions": [
+        "Audit component IDs/aria-labels to ensure selectors match visible text.",
+        "Add smoke test that asserts presence of all primary inputs on first paint.",
+        "Provide fallback copy or guided tour highlighting where to click."
+      ]
+    },
+    {
+      "area": "Form validation & feedback",
+      "why_it_matters": "Silent failures (typing text into number field, conversion result never showing) confuse users and erode trust.",
+      "next_actions": [
+        "Introduce inline validation messages (‘Please enter numbers only’).",
+        "Disable unsupported keystrokes in number inputs.",
+        "Show loading/progress states while calculations run; surface errors if timeout >3 s."
+      ]
+    },
+    {
+      "area": "Calculation logic & placeholder data",
+      "why_it_matters": "Displaying 5 calories total or negative calories signals broken math, making the planner useless.",
+      "next_actions": [
+        "Unit-test BMR and conversion formulas; seed with realistic default data.",
+        "Hide result sections until calculations succeed.",
+        "Add sanity checks (e.g., calories should be > 500)."
+      ]
+    },
+    {
+      "area": "Visual hierarchy, alignment, and theming",
+      "why_it_matters": "Inconsistent spacing, contrast, and typography make the app look unpolished and reduce readability, especially in dark mode.",
+      "next_actions": [
+        "Adopt a design system (e.g., Material/Chakra) for spacing & typography tokens.",
+        "Run automated accessibility contrast tests.",
+        "Standardize button styles; ensure primary CTA stands out."
+      ]
+    },
+    {
+      "area": "Copy accuracy & professionalism",
+      "why_it_matters": "Repeated typos (‘persons’), grammar errors, and vague text lower credibility.",
+      "next_actions": [
+        "Run spell-check across codebase or use CI linting for copy.",
+        "Have UX writer review all static text.",
+        "Implement content-management or i18n files for easier proofreading."
+      ]
+    },
+    {
+      "area": "Robust selectors for testing & accessibility",
+      "why_it_matters": "Flaky tests reveal that elements lack stable IDs/test-ids, also affecting screen-reader users.",
+      "next_actions": [
+        "Add data-testid attributes on key components.",
+        "Ensure aria-labels mirror visible labels.",
+        "Document selector strategy for QA and dev teams."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Make all primary inputs & CTAs visible and uniquely labeled (Name, Age, Generate Meal Plan)."
+    },
+    {
+      "rank": 2,
+      "description": "Fix obvious typos and copy errors site-wide – fastest credibility win."
+    },
+    {
+      "rank": 3,
+      "description": "Add inline validation with clear error text for Age/Number fields to prevent silent crashes."
+    },
+    {
+      "rank": 4,
+      "description": "Standardize spacing & button styling via a shared CSS utility or design-system tokens."
+    },
+    {
+      "rank": 5,
+      "description": "Inject realistic default BMR/calorie values and block display of nonsensical results."
+    }
+  ]
+}

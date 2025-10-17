@@ -1,0 +1,155 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Land on AI-Meal-Planner home page",
+        "stepStatus": "pass",
+        "details": [
+          "Homepage loads at http://localhost:8501 in every test.",
+          "Visual QA flags multiple minor UI issues (typo, button styling) but page is reachable."
+        ]
+      },
+      {
+        "title": "Look for and try to use the Name input",
+        "stepStatus": "fail",
+        "details": [
+          "Automation cannot find the field with aria-label “Enter your name”.",
+          "Real shopper would be blocked from giving required personal data."
+        ]
+      },
+      {
+        "title": "Locate Age input and test validation",
+        "stepStatus": "fail",
+        "details": [
+          "Field is visible, but test cannot enter alphabetic characters into number input and no validation message is surfaced.",
+          "Indicates poor or missing inline validation / error messaging."
+        ]
+      },
+      {
+        "title": "Interact with weight-height Unit Conversion (Metric → Imperial)",
+        "stepStatus": "pass",
+        "details": [
+          "User can switch to Imperial and see initial conversion.",
+          "Several alignment / contrast issues noted."
+        ]
+      },
+      {
+        "title": "Convert back (Imperial → Metric) and read results",
+        "stepStatus": "fail",
+        "details": [
+          "Expected metric results (e.g., “70 kg”) never appear—timeout after 5 s.",
+          "Leaves user uncertain whether conversion worked."
+        ]
+      },
+      {
+        "title": "Generate Meal Plan via “Create a Basket”",
+        "stepStatus": "fail",
+        "details": [
+          "Button works but resulting plan lacks expected breakfast/lunch/dinner rows—table cells not found.",
+          "User sees partial or confusing output."
+        ]
+      },
+      {
+        "title": "View calorie-percentage distribution page",
+        "stepStatus": "fail",
+        "details": [
+          "50 % breakfast text not present; likely incorrect or missing copy/render logic."
+        ]
+      },
+      {
+        "title": "Find “Generate Meal Plan” (AI integration) button",
+        "stepStatus": "fail",
+        "details": [
+          "Button is missing so user cannot access advanced AI feature."
+        ]
+      },
+      {
+        "title": "Read AI meal descriptions",
+        "stepStatus": "fail",
+        "details": [
+          "Automation can’t uniquely locate meal description blocks—content either absent or too generic to match.",
+          "Creative copy and nutrition insights not delivered."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Initial curiosity and confidence on load quickly turn to confusion when the very first form field is missing. Minor relief when some inputs appear to work, but frustration grows with every silent failure (no results after conversion, no meal items, missing buttons). By the end the shopper feels distrustful of the app’s reliability and is unlikely to continue.",
+  "qualitative_opportunities": [
+    {
+      "area": "Key inputs & CTAs missing or invisible",
+      "why_it_matters": "If users cannot find Name, Generate Meal Plan, or Submit buttons, the core flows are dead ends.",
+      "next_actions": [
+        "Audit component visibility / conditional rendering; ensure default visible state.",
+        "Add end-to-end tests for presence before release.",
+        "Give CTAs distinctive styling and adequate contrast."
+      ]
+    },
+    {
+      "area": "Layout alignment, spacing, and padding",
+      "why_it_matters": "Misaligned labels and inconsistent spacing make the form feel unfinished and hurt credibility.",
+      "next_actions": [
+        "Adopt a spacing scale (e.g., 4/8/16 px) and apply via CSS variables.",
+        "Use flex/grid for consistent label-input alignment.",
+        "Run automated visual regression to catch future drift."
+      ]
+    },
+    {
+      "area": "Typography & visual hierarchy",
+      "why_it_matters": "Inconsistent font sizes blur the difference between headings, body text, and helper copy, slowing comprehension.",
+      "next_actions": [
+        "Define H1–H4, body, caption styles in design system.",
+        "Ensure headings stand out with weight/size, not just color.",
+        "Add snapshot tests for heading levels."
+      ]
+    },
+    {
+      "area": "Copy accuracy (spelling & grammar)",
+      "why_it_matters": "Typos like “persons” signal low quality and reduce trust, especially in health-related apps.",
+      "next_actions": [
+        "Pass all static text through spell-check & Grammarly.",
+        "Add linter step for common words/phrases.",
+        "Empower content owner to review before deploy."
+      ]
+    },
+    {
+      "area": "Inline validation & feedback",
+      "why_it_matters": "Silent failures (e.g., wrong age input, impossible name field) frustrate users and hide how to fix issues.",
+      "next_actions": [
+        "Add instant error messages below fields.",
+        "Block submission until valid but explain why.",
+        "Use aria-live regions for screen-reader feedback."
+      ]
+    },
+    {
+      "area": "Calculation/result rendering",
+      "why_it_matters": "When conversions or meal plans don’t appear, users doubt correctness and abandon.",
+      "next_actions": [
+        "Ensure API or client-side calc promises resolve and render component state.",
+        "Add loading spinners and explicit error states.",
+        "Increase test timeouts only if render is actually slow; otherwise optimize computation."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Make all essential form fields and buttons permanently visible and visually distinct."
+    },
+    {
+      "rank": 2,
+      "description": "Fix obvious copy errors (“person’s”, “meal planner” etc.) to boost trust instantly."
+    },
+    {
+      "rank": 3,
+      "description": "Standardize spacing & alignment using a simple flex/grid layout and a spacing scale."
+    },
+    {
+      "rank": 4,
+      "description": "Implement basic inline validation with clear error messages for Name and Age fields."
+    },
+    {
+      "rank": 5,
+      "description": "Ensure conversion and meal-plan result components render or show a friendly error instead of silently failing."
+    }
+  ]
+}

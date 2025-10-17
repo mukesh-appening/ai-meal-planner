@@ -1,0 +1,139 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Landing on the AI-Meal-Planner home page",
+        "stepStatus": "pass",
+        "details": [
+          "All 12 scenarios begin by loading http://localhost:8501.",
+          "Visual QA immediately reports mis-alignment, inconsistent typography, low contrast, and a repeated typo (“persons”)."
+        ]
+      },
+      {
+        "title": "Trying to locate core form fields",
+        "stepStatus": "fail",
+        "details": [
+          "In the very first test the Name field is never detected → automation bails out after 15 retries.",
+          "Several later flows repeatedly fail to find the ‘Generate Meal Plan’ or other CTAs. Real users would assume the feature is broken or still loading."
+        ]
+      },
+      {
+        "title": "Entering basic profile data (name, age, weight, height, units, gender)",
+        "stepStatus": "mixed",
+        "details": [
+          "Positive: gender radio-buttons work and update the BMR in the one scenario that fully passed.",
+          "Negative: non-numeric input produces no friendly error; negative or extreme values give no validation feedback; unit toggle shows Imperial→Metric conversion but Metric→Imperial fails; reverse conversion never renders the expected ‘70 kg’ element."
+        ]
+      },
+      {
+        "title": "Requesting actions (Calculate / Create Basket / Generate Meal Plan)",
+        "stepStatus": "fail",
+        "details": [
+          "Buttons are sometimes absent or invisible (tests 6 & 7).",
+          "Meal-plan generation often completes but critical content is missing (no breakfast/lunch/dinner rows, no calorie splits, creative descriptions not rendered)."
+        ]
+      },
+      {
+        "title": "Edge-case & error-handling scenarios",
+        "stepStatus": "fail",
+        "details": [
+          "Invalid inputs (negative age, huge numbers, API failures) surface no error messages; tests time out waiting for ‘Invalid age value’.",
+          "Simulated API-error flow cannot be initiated because the UI offers no control."
+        ]
+      },
+      {
+        "title": "Layout / theming / responsiveness checks",
+        "stepStatus": "fail",
+        "details": [
+          "Dark theme detected, but many alignment & spacing issues remain.",
+          "Overflow & responsive resize not tested—script stuck in loop trying to verify visibility of ‘Enter your name’."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Curiosity → mild concern (cluttered layout, typo on hero text) → frustration (key inputs or buttons missing) → brief relief (gender selection actually updates BMR) → growing distrust (conversion wrong, meal plan incomplete) → abandonment when no validation/error messages appear.",
+  "qualitative_opportunities": [
+    {
+      "area": "Visual hierarchy & layout (alignment, spacing, padding)",
+      "why_it_matters": "Crowded or misaligned forms make the product feel unpolished and erode trust, especially for a nutrition-focused tool.",
+      "next_actions": [
+        "Adopt a grid/layout system; use consistent margins & gutters.",
+        "Run an automated linter (Stylelint) and design-token system for spacing.",
+        "Add responsive break-points and test in Storybook/Chromatic."
+      ]
+    },
+    {
+      "area": "Copy & micro-copy quality",
+      "why_it_matters": "Spelling/grammar errors (‘persons’, ‘based’) instantly lower perceived credibility.",
+      "next_actions": [
+        "Spell-check all static text; add copy to design QA checklist.",
+        "Show dynamic calorie values in human-friendly formats (e.g., commas, kcal)."
+      ]
+    },
+    {
+      "area": "Primary call-to-action visibility",
+      "why_it_matters": "Users cannot proceed if buttons are hidden or indistinct.",
+      "next_actions": [
+        "Standardise CTA style (size, colour, placement).",
+        "Keep at least one prominent CTA above the fold.",
+        "Implement loading skeletons so users know elements are still rendering."
+      ]
+    },
+    {
+      "area": "Input validation & error handling",
+      "why_it_matters": "Health calculations rely on correct data; silent failures create dangerous misinformation.",
+      "next_actions": [
+        "Add front-end rules (min/max, numeric only, required).",
+        "Surface inline error text with ARIA roles for accessibility.",
+        "Unit-test negative/zero/large numbers and non-numeric strings."
+      ]
+    },
+    {
+      "area": "Functional accuracy (conversion, calorie math, meal content)",
+      "why_it_matters": "Incorrect numbers break user trust and defeat the purpose of the planner.",
+      "next_actions": [
+        "Double-check conversion formulas and round-trip tests Metric↔Imperial.",
+        "Verify BMR equation implementation; ensure realistic calorie outputs.",
+        "Populate meal-plan tables before rendering or show a ‘no data’ alert."
+      ]
+    },
+    {
+      "area": "API & network-failure resilience",
+      "why_it_matters": "Third-party calls will fail; graceful degradation prevents blank screens.",
+      "next_actions": [
+        "Introduce retry logic / user-facing error banners.",
+        "Provide a way to simulate errors in staging for QA."
+      ]
+    },
+    {
+      "area": "Accessibility basics",
+      "why_it_matters": "Visible labels & proper contrast widen audience reach and help automation succeed.",
+      "next_actions": [
+        "Ensure every visible label matches its aria-label.",
+        "Fix colour contrast against dark theme background."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Correct all spelling/grammar errors and unify CTA button styling to immediately raise perceived quality."
+    },
+    {
+      "rank": 2,
+      "description": "Implement client-side input validation with clear inline error messages for name, age, weight, height."
+    },
+    {
+      "rank": 3,
+      "description": "Apply a consistent CSS layout grid to align labels, inputs, and sections; fix padding/margin tokens."
+    },
+    {
+      "rank": 4,
+      "description": "Patch Metric↔Imperial reverse conversion logic and retest; add unit tests to prevent regression."
+    },
+    {
+      "rank": 5,
+      "description": "Expose user-friendly error handling for missing data or API/network failures (toast/banner + retry)."
+    }
+  ]
+}

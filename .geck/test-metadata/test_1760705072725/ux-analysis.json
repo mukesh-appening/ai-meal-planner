@@ -1,0 +1,160 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Landing on AI-Meal-Planner home page",
+        "stepStatus": "pass",
+        "details": [
+          "Site loads but screenshots reveal numerous UI red flags (mis-aligned elements, inconsistent typography, obvious typo “persons”)."
+        ]
+      },
+      {
+        "title": "Trying to use basic text input (Name)",
+        "stepStatus": "fail",
+        "details": [
+          "Automated test could not find input with aria-label “Enter your name”.",
+          "Looped until sub-step limit hit → hard functional failure."
+        ]
+      },
+      {
+        "title": "Attempting to enter Age",
+        "stepStatus": "fail",
+        "details": [
+          "Age input present, but app won’t accept non-numeric text (expected) yet offers no explanatory helper/error.",
+          "Later step supplying negative or out-of-range numbers yields no validation message."
+        ]
+      },
+      {
+        "title": "‘Create a Basket’ / ‘Generate Meal Plan’ CTAs",
+        "stepStatus": "mixed",
+        "details": [
+          "Button sometimes present, sometimes completely missing → test #1760704971847 hard fail.",
+          "When present, clicking generates meal plan, but subsequent steps fail because list items or calories are missing / oddly low (5.0 cal) or negative (-161 cal)."
+        ]
+      },
+      {
+        "title": "Unit conversion tool",
+        "stepStatus": "fail",
+        "details": [
+          "Metric → Imperial path works, reverse path (Imperial → Metric) times-out; expected 70 kg never renders."
+        ]
+      },
+      {
+        "title": "Gender radio buttons",
+        "stepStatus": "pass (only fully passing test)",
+        "details": [
+          "Selecting Male/Female updates calorie banner, though values appear nonsensical (5 cal, ‑161 cal)."
+        ]
+      },
+      {
+        "title": "Layout / dark theme / responsive sweep",
+        "stepStatus": "fail",
+        "details": [
+          "High rate of ‘looks off’ findings: inconsistent padding, missing buttons, elements overlap, lack of three-column integrity, etc.",
+          "Test aborted at ‘Ensure all interactive elements visible’."
+        ]
+      },
+      {
+        "title": "Error-handling scenarios (negative age, large numbers, empty required)",
+        "stepStatus": "fail",
+        "details": [
+          "No validation message rendered (locator for ‘Invalid age value’ not found).",
+          "User would have no idea what went wrong."
+        ]
+      },
+      {
+        "title": "AI meal description quality",
+        "stepStatus": "fail",
+        "details": [
+          "Locator strict-mode errors: description blocks either not generated or buried; creative copy absent."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Initial curiosity → mild concern (visual polish issues) → rising frustration (can’t find input fields, missing buttons, no feedback) → brief relief when gender toggle works → confusion/disbelief at nonsensical calorie outputs → abandonment.",
+  "qualitative_opportunities": [
+    {
+      "area": "Visual consistency (spacing, alignment, typography, button styles)",
+      "why_it_matters": "First-impression trust and overall usability drop when UI looks unpolished; users assume underlying logic is unreliable.",
+      "next_actions": [
+        "Adopt a design system / style-guide (e.g., spacing scale, typography scale, button component).",
+        "Run automated linting for spelling/grammar to catch ‘person’s’, ‘based on’ typos.",
+        "Add CSS utility classes or a framework (e.g., Tailwind, Chakra) to enforce consistency."
+      ]
+    },
+    {
+      "area": "Critical CTAs visibility (‘Generate Meal Plan’, ‘Create a Basket’)",
+      "why_it_matters": "If the main action is invisible or intermittent, users literally cannot complete their goal.",
+      "next_actions": [
+        "Audit page rendering logic—ensure CTAs are always mounted and above the fold.",
+        "Use explicit aria-labels & test-ids so both users and automation can locate buttons.",
+        "Apply primary button styling (color contrast, size)."
+      ]
+    },
+    {
+      "area": "Input field discoverability & labeling",
+      "why_it_matters": "Hidden or unlabeled fields block data entry and break automations/accessibility.",
+      "next_actions": [
+        "Confirm each form control has unique id, label, aria-label, and visible placeholder.",
+        "Visually group related inputs with clear headings.",
+        "Add focus/hover states so users spot interactive areas."
+      ]
+    },
+    {
+      "area": "Validation & error feedback",
+      "why_it_matters": "Silent failures (e.g., negative age accepted, no message) leave users stuck and erode confidence.",
+      "next_actions": [
+        "Implement real-time and on-submit validation with inline error text.",
+        "Standardise error component (red text, icon, aria-live region).",
+        "Unit-test edge cases: negative, zero, extreme values, empty mandatory fields."
+      ]
+    },
+    {
+      "area": "Domain logic correctness (calorie math, unit conversions)",
+      "why_it_matters": "Incorrect or absurd outputs (5 cal total, ‑161 cal) ruin credibility of a health app.",
+      "next_actions": [
+        "Write backend/unit tests for BMR & conversion formulas.",
+        "Display sample reference values in QA to catch regressions.",
+        "Surface calculation assumptions to users for transparency."
+      ]
+    },
+    {
+      "area": "Response loading & placeholder states",
+      "why_it_matters": "Tests time-out waiting for converted weights or meal descriptions; real users perceive this as a hang.",
+      "next_actions": [
+        "Add skeleton loaders / spinners with time-outs and retry prompts.",
+        "Log API latency; optimise or cache heavy AI calls."
+      ]
+    },
+    {
+      "area": "Copy & tone (spelling, grammar, hierarchy)",
+      "why_it_matters": "Professional copy increases trust; mis-spellings are quick wins yet high-visibility.",
+      "next_actions": [
+        "Run content review pass; connect to spell-checker CI.",
+        "Clarify headlines vs body with size/weight contrast."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Fix missing / inconsistent CTAs (‘Generate Meal Plan’, ‘Create a Basket’) and ensure they are always visible with primary button styling."
+    },
+    {
+      "rank": 2,
+      "description": "Implement inline validation & error messages for all form fields (name required, age numeric & range-checked)."
+    },
+    {
+      "rank": 3,
+      "description": "Correct glaring calculation errors in BMR and unit conversion logic; add unit tests to lock them down."
+    },
+    {
+      "rank": 4,
+      "description": "Standardise spacing, alignment, and typography via a shared CSS framework to remove the majority of ‘looks off’ issues quickly."
+    },
+    {
+      "rank": 5,
+      "description": "Patch all copy typos (‘person’s’, ‘meal planner’, etc.) and add automated spell-check to CI to prevent regressions."
+    }
+  ]
+}

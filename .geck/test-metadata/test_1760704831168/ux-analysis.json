@@ -1,0 +1,119 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Launch site",
+        "stepStatus": "pass",
+        "details": [
+          "User opens browser and goes to http://localhost:8501.",
+          "Page loads, but automated UI review flags two issues: inconsistent button styling and a typo (“persons” → “person’s”)."
+        ]
+      },
+      {
+        "title": "Locate name-input field",
+        "stepStatus": "fail",
+        "details": [
+          "Automation cannot find an input with aria-label “Enter your name”.",
+          "Runner exceeds retry limit and aborts further scripted steps."
+        ]
+      },
+      {
+        "title": "Enter valid name",
+        "stepStatus": "pending",
+        "details": [
+          "Not reached because previous step failed."
+        ]
+      },
+      {
+        "title": "Clear field",
+        "stepStatus": "pending",
+        "details": [
+          "Not reached."
+        ]
+      },
+      {
+        "title": "Enter special characters",
+        "stepStatus": "pending",
+        "details": [
+          "Not reached."
+        ]
+      },
+      {
+        "title": "Enter very long string",
+        "stepStatus": "pending",
+        "details": [
+          "Not reached."
+        ]
+      },
+      {
+        "title": "Review validation responses",
+        "stepStatus": "pending",
+        "details": [
+          "Not reached."
+        ]
+      },
+      {
+        "title": "Capture final screenshot",
+        "stepStatus": "pending",
+        "details": [
+          "Not reached."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Initial confidence as homepage loads, quickly replaced by confusion when no obvious name field appears. Repeated invisible-input errors spiral into frustration and abandonment because the core task (typing a name) is impossible. Overall feeling: blocked and distrustful of quality.",
+  "qualitative_opportunities": [
+    {
+      "area": "Missing / mis-identified name input",
+      "why_it_matters": "Primary task is impossible, causing instant drop-off.",
+      "next_actions": [
+        "Ensure a visible text field is present on page load.",
+        "Add a clear label and placeholder such as “Your name”.",
+        "Include aria-label or associated <label> for accessibility & testability."
+      ]
+    },
+    {
+      "area": "Automated test instability (infinite retries)",
+      "why_it_matters": "Creates long waiting times and hides root cause; reflects potential performance or selector issues users may also feel (slow, unresponsive).",
+      "next_actions": [
+        "Set sensible retry/time-out thresholds.",
+        "Surface a human-readable error when element not found.",
+        "Audit selectors—prefer stable IDs over aria-labels alone."
+      ]
+    },
+    {
+      "area": "Copy accuracy – typo “persons”",
+      "why_it_matters": "Typos reduce trust and perceived professionalism.",
+      "next_actions": [
+        "Run spell-check/grammar QA pass.",
+        "Adopt content style-guide review in CI."
+      ]
+    },
+    {
+      "area": "Button style consistency",
+      "why_it_matters": "Inconsistent visuals make UI feel broken and lower credibility.",
+      "next_actions": [
+        "Define global button component with consistent size, color, border-radius.",
+        "Run visual regression tests after each change."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Add visible, properly labelled name input field (with aria-label & <label>)."
+    },
+    {
+      "rank": 2,
+      "description": "Fix the “persons” typo to restore trust instantly."
+    },
+    {
+      "rank": 3,
+      "description": "Implement a shared button component to unify style across the app."
+    },
+    {
+      "rank": 4,
+      "description": "Shorten test retry timeout and improve selector robustness to avoid long hangs."
+    }
+  ]
+}

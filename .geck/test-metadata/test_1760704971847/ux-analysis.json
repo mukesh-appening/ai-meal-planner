@@ -1,0 +1,150 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Launch site (all tests)",
+        "stepStatus": "pass",
+        "details": [
+          "Every scenario begins by opening http://localhost:8501. Page loads, but automated UI reviews flag multiple visual issues (mis-aligned inputs, inconsistent padding, typos such as “a persons information”)."
+        ]
+      },
+      {
+        "title": "Name-field test – cannot locate input",
+        "stepStatus": "fail",
+        "details": [
+          "Automation loops 15× trying to find the input with aria-label “Enter your name”.",
+          "Test aborts before any typing scenarios can run. Indicates element either not rendered, not in DOM on time, or missing aria-label."
+        ]
+      },
+      {
+        "title": "Age-field test – rejects non-numeric value",
+        "stepStatus": "fail",
+        "details": [
+          "Age input is located successfully.",
+          "Attempt to type “abc” into HTML number input throws ‘cannot type text into input[type=number]’.",
+          "Further validation steps (out-of-range, correct range, BMR calculation) never execute."
+        ]
+      },
+      {
+        "title": "Unit-conversion workflow – Metric ⇄ Imperial",
+        "stepStatus": "fail",
+        "details": [
+          "User flows through 8 sub-steps (toggle unit system, enter metric & imperial values) with visible UI but repeated visual-design issues.",
+          "Final assertion that converted metric values re-appear after imperial input times out – user never sees confirmation of accurate conversion."
+        ]
+      },
+      {
+        "title": "Create Basket – meal-plan generation",
+        "stepStatus": "fail",
+        "details": [
+          "‘Create a Basket’ button works and high-level headings appear, but detailed meal rows (breakfast/lunch/dinner items) can’t be found within 5 s timeout.",
+          "User left wondering if plan really generated or is still loading."
+        ]
+      },
+      {
+        "title": "Meal-plan display – calorie distribution",
+        "stepStatus": "fail",
+        "details": [
+          "Page shows generic text, but specific “50 % calories for breakfast” (and other percentages) not rendered.",
+          "Down-stream checks for lunch/dinner and column layout never run."
+        ]
+      },
+      {
+        "title": "Generate Meal Plan (AI integration) – button missing",
+        "stepStatus": "fail",
+        "details": [
+          "Automated test cannot find the ‘Generate Meal Plan’ button at all, so no AI meal descriptions are produced.",
+          "Further steps about Groq/Llama-3 integration remain pending."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "Initial optimism when the site opens quickly gives way to confusion: key form fields are hard to find, spelling errors undermine trust, and missing / misaligned controls make the experience feel unfinished. Repeated timeouts (name field, conversion result, meal items) create frustration and doubt that actions are working. Because buttons and feedback aren’t consistent, a real shopper would likely abandon the flow before completing any goal.",
+  "qualitative_opportunities": [
+    {
+      "area": "Input visibility & labelling",
+      "why_it_matters": "Core actions (entering name, age, weight, etc.) can’t proceed if fields can’t be found by users or assistive tech.",
+      "next_actions": [
+        "Ensure all interactive fields are rendered by default or loaded quickly after page mount.",
+        "Add unique aria-labels/ids that match copy exactly (e.g., “Enter your name”).",
+        "Include placeholder text or inline labels visible at all viewport sizes."
+      ]
+    },
+    {
+      "area": "Critical CTAs missing or unclear",
+      "why_it_matters": "Users cannot progress (Generate Meal Plan button absent). Missing buttons stall conversion and damage credibility.",
+      "next_actions": [
+        "Audit all pages for presence & affordance of primary buttons.",
+        "Standardise CTA styling (colour, size, position) so they are instantly recognisable.",
+        "Add disabled/loading states with spinners so users know work is in progress."
+      ]
+    },
+    {
+      "area": "Visual hierarchy, alignment, and spacing",
+      "why_it_matters": "Crowded or uneven layouts slow scanning and feel unprofessional, especially on forms with many fields.",
+      "next_actions": [
+        "Apply consistent grid / spacing tokens (e.g., 8 px scale) to inputs & sections.",
+        "Use larger, bolder headings to separate major tasks (Information entry vs. Results).",
+        "Run automated visual-regression tests to catch misalignment."
+      ]
+    },
+    {
+      "area": "Copy quality & micro-copy",
+      "why_it_matters": "Typos (“persons”) and inconsistent units (“meals planner”) erode trust and can confuse non-native speakers.",
+      "next_actions": [
+        "Run spell-check / grammar QA on all static copy.",
+        "Adopt style-guide for unit abbreviations and capitalisation.",
+        "Leverage i18n tools to manage strings centrally."
+      ]
+    },
+    {
+      "area": "Input validation & feedback",
+      "why_it_matters": "Silent failures (typing ‘abc’ into number field) leave users guessing; clear messaging prevents frustration.",
+      "next_actions": [
+        "Show inline error messages (“Age must be a number between X–Y”).",
+        "Prevent invalid keystrokes or auto-correct where possible.",
+        "Display success confirmations when calculations complete (e.g., toast ‘Conversion done’)."
+      ]
+    },
+    {
+      "area": "Performance / async loading states",
+      "why_it_matters": "Meal plan generation & conversions take noticeable time; without feedback, users think it’s broken.",
+      "next_actions": [
+        "Add skeleton loaders or progress indicators for long operations.",
+        "Increase timeout thresholds or optimise API calls.",
+        "Logically order rendering so essential content appears first."
+      ]
+    },
+    {
+      "area": "Accessibility (a11y) compliance",
+      "why_it_matters": "ARIA roles missing cause automated and real assistive-tech failures; inclusivity is mandatory and benefits SEO.",
+      "next_actions": [
+        "Add proper role attributes to tables/lists displaying meal items.",
+        "Test with keyboard-only navigation and screen readers.",
+        "Contrast-check colour palette to meet WCAG AA."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Fix typos and incorrect copy site-wide to boost professionalism instantly."
+    },
+    {
+      "rank": 2,
+      "description": "Ensure all primary buttons (‘Generate Meal Plan’, ‘Submit/Calculate’) are present, consistently styled, and provide loading feedback."
+    },
+    {
+      "rank": 3,
+      "description": "Expose and label critical input fields (name, age, weight, height) with clear aria-labels and placeholders so automation and humans can find them."
+    },
+    {
+      "rank": 4,
+      "description": "Apply a uniform spacing / alignment rule set to form labels and inputs to eliminate the most obvious visual noise."
+    },
+    {
+      "rank": 5,
+      "description": "Add inline validation & error messaging for numeric fields to prevent silent failures when users enter invalid data."
+    }
+  ]
+}

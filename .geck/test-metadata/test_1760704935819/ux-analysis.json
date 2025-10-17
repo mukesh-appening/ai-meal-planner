@@ -1,0 +1,146 @@
+{
+  "narrative": {
+    "steps": [
+      {
+        "title": "Landing on the AI-Meal-Planner home page",
+        "stepStatus": "pass",
+        "details": [
+          "All five tests successfully loaded http://localhost:8501.",
+          "Immediate visual QA, however, flags multiple UI issues (typos, mis-aligned inputs, missing / inconsistent buttons, poor spacing)."
+        ]
+      },
+      {
+        "title": "Name-field validation flow (Test: User Input Validation – Name Field)",
+        "stepStatus": "fail",
+        "details": [
+          "Step 2 could not find the name input (infinite retries until hard stop).",
+          "All later steps (typing, clearing, edge-case inputs) were never executed."
+        ]
+      },
+      {
+        "title": "Age-field & BMR flow (Test: Age Field & BMR Calculation)",
+        "stepStatus": "fail",
+        "details": [
+          "Age input visible (step 2).",
+          "Typing non-numeric text in a numeric field throws Playwright error; test halts.",
+          "Down-stream validation, BMR calculation and screenshot not reached."
+        ]
+      },
+      {
+        "title": "Unit-conversion tool (Test: Metric ⇄ Imperial)",
+        "stepStatus": "fail",
+        "details": [
+          "Metric inputs accept numbers and show Imperial conversion (steps 1-5 pass).",
+          "Switch to Imperial, inputs update and accept data (steps 6-8 pass).",
+          "FAIL at step 9 – expected converted metric values never appear (timeout).",
+          "Final screenshot step not executed."
+        ]
+      },
+      {
+        "title": "Create-a-Basket meal-plan flow (Test: Meal Planning Algorithm)",
+        "stepStatus": "fail",
+        "details": [
+          "User clicks ‘Create a Basket’, sees headline and calorie sections (steps 1-5 pass).",
+          "Step 6 looks for detailed meal-items table → timeout; rest of checks skipped."
+        ]
+      },
+      {
+        "title": "Calorie-distribution layout (Test: Meal Plan Display)",
+        "stepStatus": "fail",
+        "details": [
+          "Page loads and headline text visible (steps 1-2).",
+          "Step 3 expects ‘50 % calories for breakfast’ text → not found; test stops.",
+          "Checks for 33 %/17 % and column layout never run."
+        ]
+      }
+    ]
+  },
+  "emotional_arc": "At first the shopper feels intrigued (page loads) but very quickly encounters trust-eroding friction: confusing layout, misspellings, missing or misaligned inputs. Moments of relief appear when some inputs work (e.g., unit change) but are followed by dead-ends (missing converted result, meal items not shown). Overall trajectory: mild interest → growing confusion → repeated frustration → abandonment.",
+  "qualitative_opportunities": [
+    {
+      "area": "Missing / invisible critical inputs (Name, Converted Metric values, Meal-items table)",
+      "why_it_matters": "Users cannot complete primary tasks (entering data, viewing results); they assume the app is broken.",
+      "next_actions": [
+        "Audit conditional rendering logic—ensure all required inputs & result containers mount on initial load.",
+        "Add automated smoke test to fail fast when core selectors are absent.",
+        "Give each critical element a stable aria-label / test-id."
+      ]
+    },
+    {
+      "area": "Form field alignment & spacing",
+      "why_it_matters": "Misaligned labels/inputs slow comprehension and feel unpolished, hurting credibility.",
+      "next_actions": [
+        "Apply flex / grid layout with consistent gap spacing.",
+        "Define a single spacing scale in the design system and reuse tokens.",
+        "Run visual regression tests on common viewports."
+      ]
+    },
+    {
+      "area": "Button visibility & styling consistency",
+      "why_it_matters": "Users hunt for CTAs (‘Submit’, ‘Create a Basket’), causing friction.",
+      "next_actions": [
+        "Ensure primary buttons have consistent color, size, hover & disabled states.",
+        "Place primary CTA above the fold and inline with form flow.",
+        "Audit contrast ratios for accessibility."
+      ]
+    },
+    {
+      "area": "Copy accuracy (typos, grammar, numeric formatting)",
+      "why_it_matters": "Spelling errors (‘persons’, ‘meals planner’) diminish trust and look amateurish.",
+      "next_actions": [
+        "Pass all visible strings through spell/grammar checker.",
+        "Add content-lint CI step to block obvious typos.",
+        "Localise numeric formatting (e.g., 1 234 vs 1234 calories)."
+      ]
+    },
+    {
+      "area": "Validation & error messaging",
+      "why_it_matters": "Users receive no feedback when entering wrong data (e.g., text in numeric field) or see hard stops without explanation.",
+      "next_actions": [
+        "Implement inline validation messages (e.g., “Please enter numbers only”).",
+        "Prevent browser exceptions by sanitising input before fill().",
+        "Add toast or field-level helper text for range constraints."
+      ]
+    },
+    {
+      "area": "Visual hierarchy & typography",
+      "why_it_matters": "Headings, subtitles and body text blur together; users struggle to scan information.",
+      "next_actions": [
+        "Define H1–H3 font-size/weight scale; apply consistently.",
+        "Increase whitespace around section headers.",
+        "Introduce accent colour or underline for section dividers."
+      ]
+    },
+    {
+      "area": "Unit conversion accuracy & visibility",
+      "why_it_matters": "Incorrect or missing conversion undermines core utility and trust.",
+      "next_actions": [
+        "Write unit-test for conversion math & rounding.",
+        "Render loading skeleton or spinner until values are ready.",
+        "Expose calculation logic to QA for faster troubleshooting."
+      ]
+    }
+  ],
+  "first_tackles": [
+    {
+      "rank": 1,
+      "description": "Fix all visible typos and copy errors (quick string edits, zero code-logic)."
+    },
+    {
+      "rank": 2,
+      "description": "Guarantee critical inputs & result containers render (add fallback defaults; give them stable test-ids)."
+    },
+    {
+      "rank": 3,
+      "description": "Standardise form layout—apply consistent label/input alignment and 8 px spacing grid."
+    },
+    {
+      "rank": 4,
+      "description": "Add inline validation + friendly error copy for numeric fields (prevents hard crashes)."
+    },
+    {
+      "rank": 5,
+      "description": "Ensure conversion result appears (hook up state update or display skeleton until ready)."
+    }
+  ]
+}
